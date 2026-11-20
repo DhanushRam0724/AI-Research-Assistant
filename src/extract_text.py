@@ -1,87 +1,59 @@
-import fitz  # PyMuPDF
-from pathlib import Path
+import fitz
 import json
+from pathlib import Path
 
 
-# Input and output directories
 PDF_DIR = Path("data/papers")
 OUTPUT_DIR = Path("data/extracted")
 
-# Create output directory if it doesn't exist
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
-def extract_text_from_pdf(pdf_path):
-    """Extract text from a single PDF."""
+for pdf_file in PDF_DIR.glob("*.pdf"):
 
-    doc = fitz.open(pdf_path)
+    print(f"Processing: {pdf_file.name}")
 
-    pages = []
+    try:
+        doc = fitz.open(pdf_file)
 
-    for page_num, page in enumerate(doc, start=1):
-        text = page.get_text("text")
+        pages = []
 
-        pages.append({
-            "page": page_num,
-            "text": text
-        })
+        for page_number, page in enumerate(doc, start=1):
 
-    doc.close()
+            text = page.get_text("text")
 
-    return pages
+            pages.append({
+                "page": page_number,
+                "text": text
+            })
 
+        data = {
+            "filename": pdf_file.name,
+            "num_pages": len(doc),
+            "pages": pages
+        }
 
-def main():
+        output_file = OUTPUT_DIR / f"{pdf_file.stem}.json"
 
-    pdf_files = list(PDF_DIR.glob("*.pdf"))
+        with open(
+            output_file,
+            "w",
+            encoding="utf-8"
+        ) as f:
 
-    print(f"Found {len(pdf_files)} PDF files.")
-
-    successful = 0
-    failed = 0
-
-    for i, pdf_path in enumerate(pdf_files, start=1):
-
-        print(f"\n[{i}/{len(pdf_files)}] Processing: {pdf_path.name}")
-
-        try:
-
-            pages = extract_text_from_pdf(pdf_path)
-
-            # Combine all page text
-            full_text = "\n\n".join(
-                page["text"] for page in pages
+            json.dump(
+                data,
+                f,
+                ensure_ascii=False,
+                indent=2
             )
 
-            # Save as JSON
-            output_path = OUTPUT_DIR / f"{pdf_path.stem}.json"
+        print(
+            f"  ✓ {len(doc)} pages extracted"
+        )
 
-            data = {
-                "filename": pdf_path.name,
-                "num_pages": len(pages),
-                "text": full_text
-            }
+        doc.close()
 
-            with open(output_path, "w", encoding="utf-8") as f:
-                json.dump(data, f, ensure_ascii=False, indent=2)
+    except Exception as e:
 
-            successful += 1
-
-            print(f"   ✓ Extracted {len(pages)} pages")
-
-        except Exception as e:
-
-            failed += 1
-            print(f"   ✗ Failed: {e}")
-
-    print("\n" + "=" * 50)
-    print("EXTRACTION COMPLETE")
-    print("=" * 50)
-
-    print(f"Successful : {successful}")
-    print(f"Failed     : {failed}")
-    print(f"Output     : {OUTPUT_DIR}")
-
-
-if __name__ == "__main__":
-    main()
+        print(f"  ✗ Error: {e}")
