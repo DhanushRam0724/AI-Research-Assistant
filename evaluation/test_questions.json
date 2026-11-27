@@ -1,0 +1,72 @@
+[
+  {
+    "id": "Q01",
+    "question": "What are the major challenges of evaluating retrieval-augmented generation systems?",
+    "relevant_chunk_ids": ["2411.06237v2_p1_chunk005", "2504.14891v1_p14_chunk000", "2404.08137v3_p1_chunk001"],
+    "relevant_paper_ids": ["2411.06237v2", "2504.14891v1", "2404.08137v3" ],
+    "notes": "Label relevant evidence after inspecting retrieved chunks."
+  },
+  {
+    "id": "Q02",
+    "question": "How does retrieval quality influence the factual accuracy of RAG answers?",
+    "relevant_chunk_ids": ["2605.00505v2_p7_chunk002", "2404.10981v2_p26_chunk000", "2507.18910v1_p5_chunk000"],
+    "relevant_paper_ids": ["2605.00505v2", "2404.10981v2", "2507.18910v1"],
+    "notes": ""
+  },
+  {
+    "id": "Q03",
+    "question": "What is the difference between dense retrieval and sparse retrieval?",
+    "relevant_chunk_ids": ["2405.06211v3_p4_chunk002", "2501.15067v1_p3_chunk001", "2410.07589v1_p15_chunk000"],
+    "relevant_paper_ids": ["2405.06211v3", "2501.15067v1", "2410.07589v1"],
+    "notes": ""
+  },
+  {
+    "id": "Q04",
+    "question": "Which evaluation metrics are used for information retrieval systems?",
+    "relevant_chunk_ids": ["2507.18910v1_p18_chunk001", "2504.05324v1_p8_chunk002", "2404.10981v2_p20_chunk002"],
+    "relevant_paper_ids": ["2507.18910v1", "2504.05324v1", "2404.10981v2"],
+    "notes": ""
+  },
+  {
+    "id": "Q05",
+    "question": "How can retrieval-augmented generation reduce hallucinations in language models?",
+    "relevant_chunk_ids": ["2504.05324v1_p2_chunk002", "2504.05324v1_p1_chunk000", "2407.12216v2_p5_chunk002"],
+    "relevant_paper_ids": ["2504.05324v1", "2504.05324v1", "2407.12216v2"],
+    "notes": ""
+  },
+  {
+    "id": "Q06",
+    "question": "What challenges arise in multimodal retrieval-augmented generation?",
+    "relevant_chunk_ids": ["2504.08748v1_p3_chunk003", "2504.08748v1_p57_chunk000", "2504.08748v1_p3_chunk004"],
+    "relevant_paper_ids": ["2504.08748v1", "2504.08748v1", "2504.08748v1"],
+    "notes": ""
+  },
+  {
+    "id": "Q07",
+    "question": "How can reranking improve the quality of retrieved evidence?",
+    "relevant_chunk_ids": ["2604.19899v1_p5_chunk006", "2506.21384v1_p3_chunk001", "2504.19754v1_p6_chunk001"],
+    "relevant_paper_ids": ["2604.19899v1", "2506.21384v1", "2504.19754v1"],
+    "notes": ""
+  },
+  {
+    "id": "Q08",
+    "question": "How are faithfulness and answer relevance evaluated in RAG systems?",
+    "relevant_chunk_ids": ["2407.12873v1_p3_chunk001", "2605.00505v2_p7_chunk002", "2411.06237v2_p4_chunk003"],
+    "relevant_paper_ids": ["2407.12873v1", "2605.00505v2", "2411.06237v2"],
+    "notes": ""
+  },
+  {
+    "id": "Q09",
+    "question": "What are the tradeoffs between retrieval latency and retrieval accuracy?",
+    "relevant_chunk_ids": ["2611.25582v1_p9_chunk001", "2404.08137v3_p10_chunk000", "2507.18910v1_p17_chunk004"],
+    "relevant_paper_ids": ["2611.25582v1", "2404.08137v3", "2507.18910v1"],
+    "notes": ""
+  },
+  {
+    "id": "Q10",
+    "question": "How does chunk size affect retrieval performance in RAG pipelines?",
+    "relevant_chunk_ids": ["2502.10868v4_p18_chunk001", "2510.02967v3_p15_chunk002", "2507.18910v1_p19_chunk002"],
+    "relevant_paper_ids": ["2502.10868v4", "2510.02967v3_p15_chunk002", "2507.18910v1"],
+    "notes": ""
+  }
+]

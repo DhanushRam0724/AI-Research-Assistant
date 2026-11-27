@@ -1,0 +1,1080 @@
+{
+  "timestamp_utc": "2026-11-27T15:36:06.069304+00:00",
+  "top_k": 10,
+  "questions_total": 10,
+  "questions_scored": 10,
+  "questions_unlabeled_skipped": [],
+  "macro_average": {
+    "precision@5": 0.6,
+    "recall@5": 1.0,
+    "mrr@5": 1.0,
+    "hit_rate@5": 1.0,
+    "precision@10": 0.3,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "hit_rate@10": 1.0
+  },
+  "per_question": [
+    {
+      "id": "Q01",
+      "question": "What are the major challenges of evaluating retrieval-augmented generation systems?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2411.06237v2_p1_chunk005",
+          "paper_id": "2411.06237v2",
+          "title": "Leveraging Retrieval-Augmented Generation for Persian University Knowledge Retrieval",
+          "page": 1,
+          "score": 0.867857,
+          "text": "Retrieval-Augmented\nGeneration\n(RAG)\nis\na\nnovel\nparadigm that enhances the performance of large language\nmodels\nby\nincorporating\ninformation\nretrieval\nprocesses\ninto the generation mechanism. This approach aims to\narXiv:2411.06237v2 [cs.IR] 1 Dec 2024"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2504.14891v1_p14_chunk000",
+          "paper_id": "2504.14891v1",
+          "title": "Front. Comput. Sci., 2025, 0(0): 1–18",
+          "page": 14,
+          "score": 0.867096,
+          "text": "14\nFront. Comput. Sci., 2025, 0(0): 1–18\n21.\nYu H, Gan A, Zhang K, Tong S, Liu Q, Liu Z. Evaluation of retrieval-\naugmented generation: A survey. In: CCF Conference on Big Data.\n2024, 102–120\n22.\nLewis P, Perez E, Piktus A, Petroni F, Karpukhin V, Goyal N, K¨uttler\nH, Lewis M, Yih W t, Rockt¨aschel T, others. Retrieval-augmented\ngeneration for knowledge-intensive nlp tasks.\nAdvances in neural\ninformation processing systems, 2020, 33: 9459–9474\n23.\nLi H, Su Y, Cai D, Wang Y, Liu L. A survey on retrieval-augmented\ntext generation. arXiv preprint arXiv:2202.01110, 2022\n24.\nDinan E, Roller S, Shuster K, Fan A, Auli M, Weston J.\nWiz-\nard of wikipedia: Knowledge-powered conversational agents. arXiv\npreprint arXiv:1811.01241, 2018\n25.\nQin L, Galley M, Brockett C, Liu X, Gao X, Dolan W B, Choi Y, Gao\nJ. Conversing by reading: Contentful neural conversation with on-\ndemand machine reading. In: Proceedings of the 57th Annual Meet-\ning of the Association for Computational Linguistics. 2019, 5427–\n26.\nKobayashi M, Takeda K. Information retrieval on the web. ACM\ncomputing surveys (CSUR), 2000, 32(2): 144–173\n27.\nLee H, Yang S, Oh H, Seo M. Generative multi-hop retrieval. In:"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2404.08137v3_p1_chunk001",
+          "paper_id": "2404.08137v3",
+          "title": "Generative Information Retrieval Evaluation",
+          "page": 1,
+          "score": 0.863283,
+          "text": "Second, we\nconsider the evaluation of emerging LLM-based generative information re-\ntrieval (GenIR) systems, including retrieval augmented generation (RAG)\nsystems. We consider approaches that focus both on the end-to-end eval-\nuation of GenIR systems and on the evaluation of a retrieval component\nas an element in a RAG system. Going forward, we expect the evaluation\nof GenIR systems to be at least partially based on LLM-based assessment,\ncreating an apparent circularity, with a system seemingly evaluating its\nown output. We resolve this apparent circularity in two ways: 1) by view-\ning LLM-based assessment as a form of “slow search”, where a slower\nIR system is used for evaluation and training of a faster production IR\nsystem; and 2) by recognizing a continuing need to ground evaluation in\nhuman assessment, even if the characteristics of that human assessment\nmust change.\narXiv:2404.08137v3 [cs.IR] 30 Jan 2025"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2411.11895v1_p3_chunk001",
+          "paper_id": "2411.11895v1",
+          "title": "arXiv:2411.11895v1  [cs.IR]  7 Nov 2024",
+          "page": 3,
+          "score": 0.860673,
+          "text": "ologies [21], [22], [23], [24], [25] and exploring advanced implementations like RAG-END2END [26].\nThe table 1 summarizes various research efforts in the ﬁeld of Retrieval-Augmented Generation (RAG), each address-\ning different aspects and challenges of integrating retrieval mechanisms with large language models (LLMs) as well as\nthe evaluation challenges of RAG systems. Key studies include the foundational work [19] that showed how incorporat-\ning retrieval into individual tasks with a single retrieval-based architecture is capable of achieving strong performance"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2411.11895v1_p14_chunk000",
+          "paper_id": "2411.11895v1",
+          "title": "arXiv:2411.11895v1  [cs.IR]  7 Nov 2024",
+          "page": 14,
+          "score": 0.860366,
+          "text": "Deploying Large Language Models with Retrieval Augmented Generation\nFigure 3: Workﬂow for Document Pre-processing\nFigure 4: System Operation Workﬂow"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2404.08137v3_p2_chunk001",
+          "paper_id": "2404.08137v3",
+          "title": "Generative Information Retrieval Evaluation",
+          "page": 2,
+          "score": 0.86028,
+          "text": "well understood. In many cases we can only provide a sketch of ongoing research\nand emerging opportunities. In general, we err on the side of describing future\npotential rather than surveying the current state of the art, since the latter has\nchanged significantly even between the time we first wrote these words and this,\nour final proofreading pass. We examine past work to try to contextualise the\nchallenges, opportunities, and speculations in more detail.\nWe interpret GenIR evaluation in two ways: (1) the use of generative meth-\nods to aid evaluation practices in Information Retrieval (IR), such as generating\ndocument relevance labels, and (2) evaluating the output of a GenIR system,\nwhich is likely employing some form of Retrieval Augmented Retrieval (RAG)\narchitecture. We start this chapter by reflecting on past assumptions and chal-\nlenges within evaluation practices and explore how LLMs can challenge these\nassumptions and contribute to the development of better practices (section 2).\nWe then address the challenges associated with evaluating the output of GenIR\nsystems (section 3). Across both sections, we speculate on possible challenges.\nGenerative Methods for IR Evaluation"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2507.18910v1_p2_chunk000",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 2,
+          "score": 0.860171,
+          "text": "1\nIntroduction\nSince its formal introduction in the seminal work\nof [52] in 2020, Retrieval-Augmented Generation\n(RAG) has witnessed rapid advancements, marked\nby a significant surge in research interest and\nscholarly publications. This paper offers a unique\nand comprehensive review of the key developments\nand contributions in the field to date. The remainder\nof this introduction outlines the background and\nmotivation for this review, defines its scope and\nobjectives, and provides an overview of the paper’s\norganization.\n1.1\nBackground and Motivation\nLarge-scale\npre-trained\nlanguage\nmodels\nhave\ndemonstrated an ability to store vast amounts of\nfactual knowledge in their parameters, but they\nstruggle with accessing up-to-date information and\nproviding verifiable sources.\nThis limitation has\nmotivated techniques that augment generative models\nwith information retrieval.\nRetrieval-Augmented\nGeneration (RAG) emerged as a solution to this\nproblem,\ncombining a neural retriever with a\nsequence-to-sequence generator to ground outputs\nin external documents [52].\nThe seminal work of\n[52] introduced RAG for knowledge-intensive tasks,\nshowing that a generative model (built on a BART"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2504.08748v1_p3_chunk003",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 3,
+          "score": 0.859611,
+          "text": "efficiently constructed, its reliability issues, and how it can be further improved.\n• Current Challenges and Future Research Directions: We discuss the existing challenges of\nMRAG, highlight potential research opportunities and directions, and provide a forward-looking\nperspective on the future development of this paradigm, encouraging researchers to delve deeper\ninto this exciting field.\nWe have provided an overall introduction to this survey paper. The section 2 presents a compre-\nhensive overview of multimodal retrieval-augmented generation, covering multiple developmental\nstages. The section 3 delves into the technical details of multimodal retrieval-augmented generation,\nfocusing on key components such as multimodal retrieval, multimodal generation, etc. In section 4,\nwe discuss how to comprehensively evaluate multimodal retrieval-augmented generation systems\nusing datasets, including specialized assessments for different competency areas. The section 5\nintroduces relevant metrics for evaluating multimodal retrieval-augmented generation systems.\nIn section 6, we outline the current technical challenges associated with multimodal retrieval-"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2411.07021v2_p10_chunk004",
+          "paper_id": "2411.07021v2",
+          "title": "Invar-RAG: Invariant LLM-aligned Retrieval for Better Generation",
+          "page": 10,
+          "score": 0.857953,
+          "text": "and generation continues to hinder unified optimization across the entire retrieval-augmented\ngeneration system [2]. To address the isolation between retrieval and generation, a novel archi-\ntecture called RA-DIT was introduced [18]. By aligning retriever scoring with LSR scoring [27],\nit has been shown to deliver state-of-the-art performance across various tasks. However, it still\nemploys dense retrievers like DRAGON+ [17] in the retrieval stage, which fails to eliminate the\nproblem at its source and introduces inefficiencies throughout the process. Correspondingly, we\nintroduce a representation learning method and invariance loss in our Invar-RAG architecture,\nwhich partially addresses these issues and explores a novel approach to using a single LLM for\nmultiple roles within the RAG system., Vol. 1, No. 1, Article. Publication date: November 2018."
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2410.15944v1_p2_chunk000",
+          "paper_id": "2410.15944v1",
+          "title": "Developing Retrieval Augmented Generation (RAG) based LLM Systems from PDFs: An Experience Report",
+          "page": 2,
+          "score": 0.857317,
+          "text": "decision making. Retrieval Augmented Generation (RAG) presents a powerful\nsolution to this problem. RAG systems pull in information from external data\nsources, like PDFs, databases, or websites, grounding the generated content in\naccurate and current data making it ideal for knowledge intensive tasks.\nIn this report, we document our experience as a step-by-step guide to build\nRAG systems that integrates PDF documents as the primary knowledge base.\nWe discuss the design choice, development of system, and evaluation of the guide,\nproviding insights into the technical challenges encountered and the practical so-\nlutions applied. We detail our experience using both proprietary tools (OpenAI)\nand open-source alternatives (Llama) with data security, offering guidance on\nchoosing the right strategy. Our insights are designed to help practitioners and\nresearchers optimize RAG models for precision, accuracy and transparency that\nbest suites their use case.\nBackground\nThis section presents the theoretical background of this study. Traditional gen-\nerative models, such as GPT, BERT, or T5 are trained on massive datasets but"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q02",
+      "question": "How does retrieval quality influence the factual accuracy of RAG answers?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2605.00505v2_p7_chunk002",
+          "paper_id": "2605.00505v2",
+          "title": "LLM-Oriented Information Retrieval: A Denoising-First",
+          "page": 7,
+          "score": 0.861075,
+          "text": "[38] and RAGChecker [147] separately measure components such as\nretrieval quality, context precision and answer faithfulness, making\nit possible to identify system failure modes. Furthermore, to iso-\nlate the true information gain, utility-based metrics like SePer [29]\nquantify the exact reduction in semantic uncertainty provided by\nthe retrieval stage to measure retrieval utility. Complementary\nbenchmarks such as RAGTruth [125], FaithEval [119], SafeRAG\n[98], and RGB [16] stress whether systems preserve faithfulness\nwhen evidence density degrades.\n(2) Fine-Grained Attribution of Long Answers. RAG systems of-\nten generate long-form answers that synthesize information across\nmultiple retrieved passages, making it difficult for attribution. To lo-\ncalize hallucinations, recent works enforce fine-grained, span-level\nattribution rather than coarse document-level overlap. FactScore\nand AlignScore [118, 211] assess factuality by decomposing answers\ninto atomic claims and evaluate as aligned pairs. Verifiable gen-\neration methods operationalize traceability by mandating quoted\nevidence [45, 116], using critic tokens during decoding [6], or ap-"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2404.10981v2_p26_chunk000",
+          "paper_id": "2404.10981v2",
+          "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+          "page": 26,
+          "score": 0.854442,
+          "text": "26\nHuang et al.\n9.1\nRetrieval Quality\nThe quality of retrieval is fundamental to any effective RAG system, directly influencing the rele-\nvance and accuracy of the generated content [46, 119, 138, 164]. Current retrieval methods, however,\nfrequently struggle with issues like noise, irrelevant documents, and fragmented information, all of\nwhich compromise the generation process.\nNoise Robustness. Irrelevant or misleading documents within the retrieved set can introduce\nnoise, leading to hallucinations or unreliable answers. This challenge highlights the need for more\nsophisticated filtering and context-aware retrieval methods that can better differentiate relevant\nfrom irrelevant content. However, Cuconasu et al. [26] present an interesting perspective by\nshowing that, under certain conditions, the inclusion of irrelevant documents can enhance overall\naccuracy. This finding challenges conventional retrieval strategies and suggests the potential for\ndeveloping specialized approaches that strategically integrate noise within the retrieval process.\nNegative Rejection. When retrieval fails to return relevant results, models often attempt to"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2507.18910v1_p5_chunk000",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 5,
+          "score": 0.850571,
+          "text": "lead to hallucinations and factual inaccuracies when\nthe model’s training data does not adequately cover\nthe query’s topic [52]. In contrast, RAG explicitly\ngrounds the generation of retrieved documents that\nserve as up-to-date evidence, enabling the model\nto generate content supported by those documents.\nThis retrieval step means that RAG’s outputs can\nbe more accurate and factually correct compared\nto generation from a standalone LLM, especially\nfor knowledge-intensive queries.\nEmpirically, [52]\ndemonstrates that a RAG model generates more\nspecific and factual responses than a parametric-only\ngenerator, since the retrieved text provides verified\ninformation that the generator can incorporate.\nAnother benefit is that the knowledge in a RAG\nsystem can be easily updated by modifying the\ndocument index (or corpus) without retraining the\ngenerator, addressing the stiffness of LLMs that\nhave fixed knowledge up to their training cutoff\ndate.\nIn summary, RAG introduces a modular\narchitecture where a retrieval component supplies\nrelevant context “just in time” for the generator,\nmarrying the strengths of Information Retrieval (IR)\nwith those of large-scale generation."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2507.18910v1_p18_chunk001",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 18,
+          "score": 0.850415,
+          "text": "model but also on the quality of the retrieval\npipeline. A robust evaluation framework must assess\nretrieval accuracy, answer quality, factuality, latency,\nand scalability. This section provides a structured\noverview of RAG evaluation criteria, benchmarks, and\nthe impact of architectural design choices. Summary\nof this section is in Table Table 1\n6.1\nEvaluation Dimensions and Metrics\nRAG performance is commonly assessed along the\nfollowing dimensions:\nRetrieval Accuracy.\nKey metrics include:\n• Recall@k – Measures the proportion of queries\nwhere a relevant document appears among the\ntop-k retrieved results.\n• Mean Reciprocal Rank (MRR) – Captures\nthe average inverse rank of the first relevant\ndocument, rewarding early placement.\n• Mean\nAverage\nPrecision\n(MAP)\n–\nEvaluates the quality of ranked retrieval across\nrelevant items.\nGeneration Quality.\nEvaluated using:\n• Exact Match (EM) and F1 Score – Common\nin QA tasks to measure overlap with reference\nanswers.\n• BLEU, ROUGE – N-gram-based measures\nused\nin\nsummarization\nand\nlong-form\ngeneration.\n• Faithfulness / Hallucination Rate – Human\nor automated evaluations of factual consistency\nwith retrieved sources.\nEfficiency and Latency."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2605.24366v2_p21_chunk000",
+          "paper_id": "2605.24366v2",
+          "title": "SA-RAG: Structuring Noisy Conversations for Retrieval-Augmented Generation",
+          "page": 21,
+          "score": 0.849961,
+          "text": "evaluate performance on 50 query instances. We\ncompare SA-RAG with representative text-based,\ngraph-based, and table-based retrieval baselines.\nWe evaluate different methods using five metrics.\nRecall measures the ability of the retriever to cover\nthe correct answer, while MR evaluates the ranking\nquality by considering the position of the correct\nresult in the retrieved list. Corr. denotes the final\nanswer correctness. In addition, we introduce two\nmetrics. ND (Noise Degradation) measures the per-\nformance drop after noise injection, where a lower\nvalue indicates stronger robustness against noise.\nGain measures the relative improvement compared\nto the text-only baseline (TextRAG-freq), reflect-\ning the effectiveness of incorporating structured\ninformation.\nAs shown in Table 3, TextRAG-freq achieves\nlimited performance across Recall, MRR, and\nCorr., and exhibits a very high ND score of 0.98,\nindicating strong sensitivity to noise. By incorpo-\nrating knowledge graph structures, GraphRAG-KG\nimproves all effectiveness metrics and reduces ND\nto 0.79. TableRAG-dir further enhances retrieval\nand answer quality, achieving a Recall of 0.45 and"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2504.15068v1_p2_chunk001",
+          "paper_id": "2504.15068v1",
+          "title": "The Great Nugget Recall: Automating Fact Extraction and RAG",
+          "page": 2,
+          "score": 0.848981,
+          "text": "It is important to emphasize that this work focuses exclusively on\nevaluating the recall of information nuggets within RAG answers.\nThere are, of course, other important aspects of RAG evaluation,\nsuch as the assessment of citation support and the fluency of an-\nswers. These are important to the overall evaluation picture, but\nbeyond the scope of this paper, as it is impossible to tackle every-\nthing all at once.\nBackground and Related Work\nRAG Systems and Benchmarks. RAG in the context of LLMs has\nbeen used to generate entirely new, non-extractive answers to\nuser queries [3, 12, 16, 20], where integrating external knowledge\nimproves factual accuracy and mitigates issues such as halluci-\nnation [11, 18]. To better understand the nuances of these sys-\ntems, RAG benchmarks have been developed to evaluate their ef-\nfectiveness on different tasks, ranging from factoid QA [6, 50] to\nlong-form answer generation [13, 49]. Additionally, RAG bench-\nmarks have been developed to explore various sources: knowledge\ngraphs [10, 30], multilingual documents [39, 40], coding [41, 48],\nstructured tabular data [17], and images [15].\nLLM-as-a-Judge Evaluation. Using LLM judges [51] in place of"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2411.06207v2_p3_chunk000",
+          "paper_id": "2411.06207v2",
+          "title": "KBM: Delineating Knowledge Boundary for Adaptive Retrieval in",
+          "page": 3,
+          "score": 0.848195,
+          "text": "These findings suggest that different LLMs pos-\nsess varying knowledge boundary in question an-\nswering and demonstrate distinct retrieval strate-\ngies. Although all models exhibit strong capabil-\nities in leveraging context, they show varying de-\ngrees of resilience to noise interference.\n2.2\nThree Impacts of RAG on LLM\nTo accurately assess the impact of RAG on LLMs,\nwe categorize its effects into three aspects:\n• Beneficial: RAG effectively solves this question.\n• Neutral: RAG has no effect on the LLM.\n• Harmful: RAG reduces the LLM’s effectiveness.\nTo isolate the impact of other modules, we use a\nsimplified RAG pipeline for analysis, retrieving the\ntop 10 blocks from Google Open Search to input\ninto the LLM. To improve robustness, we sample\neach question 30 times. Inspired by Kadavath et al.\n(2022), we generate I = 30 answer samples at\ntemperature T = 1. For a given question Q, if the\nmodel samples 20 correct answers and 10 incorrect\nones, we construct an average accuracy of knowl-\nedge for that question based on these samples, re-\nsulting in a single data point (Q, Mpred = 20\n30). Un-\nlike the approach in (Kadavath et al., 2022), which"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2503.13563v1_p7_chunk000",
+          "paper_id": "2503.13563v1",
+          "title": "MES-RAG: Bringing Multi-modal, Entity-Storage, and Secure Enhancements to RAG",
+          "page": 7,
+          "score": 0.847358,
+          "text": "Method\nuse MES-RAG\nAccuracy†\nDirect\n×\n0.58\n✓\n0.83 (+0.25)\nDSP\n×\n0.69\n✓\n0.81 (+0.12)\nSelf-RAG\n×\n0.70\n✓\n0.84 (+0.14)\nReAct\n×\n0.66\n✓\n0.80 (+0.14)\nSelf-Ask\n×\n0.73\n✓\n0.86 (+0.13)\nTable 4: Performance of baseline methods with and\nwithout MSE-RAG.\net al., 2024), and manually selected 200 unrelated\nquestions to assess robustness against hallucination\nattacks.\n4.2\nExperimental Setup\n4.2.1\nBaselines\nDirect A basic RAG implementation that uses user\ninput as the retrieval query, retrieves documents,\nand generates answers with a language model.\nDSP (Khattab et al., 2022) Employs a multi-step\nprocess to guide interactions between language and\nretrieval models, enhancing task performance by\nsynthesizing retrieved information.\nSelf-RAG (Asai et al., 2024) Integrates retrieval\nand self-reflection to enhance answer quality and\nfactual accuracy, retrieving relevant content on de-\nmand.\nReAct (Yao et al., 2023) Combines reasoning and\naction generation, allowing models to interact with\nexternal sources for more informed responses.\nSelf-Ask (Press et al., 2023) Enhances composi-\ntional reasoning by allowing the model to ask and\nanswer follow-up questions, improving complex\nquery handling.\n4.2.2"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2505.23823v2_p8_chunk002",
+          "paper_id": "2505.23823v2",
+          "title": "RAGPPI: RAG Benchmark for Protein-Protein Interactions in Drug Discovery",
+          "page": 8,
+          "score": 0.84569,
+          "text": "mine performance. By capturing such contrasts\nbetween corpus and model effects, our benchmark\neffectively evaluates both retrieval and generation,\nthe core processes of RAG. At the same time,\nLLMs tended to produce generally correct but in-\ncomplete answers. For example, Gemini achieves\nhigh accuracy in M1 (58.87%) and M2 (67.74%)\nbut low accuracy in M3 (11.02%). While LLMs\ncapture broad factual accuracy, they fail to cover\nthe full scope of domain-specific content. This\nunderscores the importance of ensemble-based ap-\nproaches that consider both answer-level accuracy\n(M1 and M2) and alignment with ground-truth that\nexperts validate (M3).\nTo explicitly assess how retrieval quality affects\nend-to-end performance, we conducted compar-\native experiments where RAG-based models re-\ntrieved evidence from either their default corpus\nor our curated paper corpus. The results show\nperformance improvements when using our paper\ncorpus, indicating that the benchmark is indeed\nsensitive to retrieval quality and not only to the\ngeneration ability of the underlying LLM. For ex-\nample, GraPPI’s accuracy increased from 13.44%\nto 74.80%, and MedGPT’s accuracy from 8.04%"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2410.20598v2_p2_chunk005",
+          "paper_id": "2410.20598v2",
+          "title": "arXiv:2410.20598v2  [cs.IR]  5 Nov 2024",
+          "page": 2,
+          "score": 0.844798,
+          "text": "tual inputs, which is now considered a crucial performance indi-\ncator in recent studies [5, 20, 21]. Meanwhile, current research [9]\nreveals that including irrelevant documents can unexpectedly in-\ncrease accuracy by more than 30%, challenging the initial belief\nthat it would degrade quality. These ﬁndings inspire us to organize\nR3AG for developing specialized strategies for eﬀective retrieval\nand to emphasize the ongoing need for further investigation into\nRAG’s robustness and reliability.\nResponse Evaluation and Reﬁnement. While RAG enhances\nLLMs by providing additional information, LLMs may still face\nchallenges with unreliable or inaccurate response generation. These\nchallenges may arise from incorrect information in the context [6]\nor issues with hallucinations [2]. Unfortunately, there is a notice-\nable gap in understanding how these challenges impact the output\nquality of RAG, as well as in developing strategies for models to\nmitigate these issues and reﬁne their responses. As such, R3AG\nis dedicated to comprehensively evaluating and enhancing the re-\nsponse quality of RAG-based LLMs across multiple dimensions,"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q03",
+      "question": "What is the difference between dense retrieval and sparse retrieval?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2405.06211v3_p4_chunk002",
+          "paper_id": "2405.06211v3",
+          "title": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented",
+          "page": 4,
+          "score": 0.884955,
+          "text": "rized into two types: sparse and dense, based on the information\nencoding methods. Sparse retrieval is word-based and applied in\ntext retrieval mostly, while dense retrieval embeds queries and ex-\nternal knowledge into vector spaces and can applied to various data\nformats.\nAs a straightforward approach, sparse retrieval, e.g., TF-IDF and\nBM25 [125, 142], usually relies on inverted index matching along\nwith the raw data input. For example, many studies directly ap-\nply BM25 for passage-level retrieval to facilitate their RAG [10,\n57, 117, 168, 196, 197], where passages are specifically represented\nas a bag of words and ranked based on term and inverse docu-\nment frequencies [54]. On top of offering supplementary to en-\nhance the input of the generator, sparse retrieval has also been\nused to find demonstrations to function in in-context learning for\nRA-LLMs [2, 96, 126, 138, 176]. The main limitation of applying\nsparse retrieval in RAG is its no-training nature, which makes the\nretrieval performance heavily rely on the quality of the database\nand the query. Moreover, such fixed term-based methods only sup-\nport similarity-based retrieval, while cannot be adapted for other"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2501.15067v1_p3_chunk001",
+          "paper_id": "2501.15067v1",
+          "title": "CG-RAG: Research Question Answering by Citation Graph Retrieval-Augmented LLMs",
+          "page": 3,
+          "score": 0.827514,
+          "text": "tion from large corpora. Two primary retrieval techniques domi-\nnate the field: sparse retrieval and dense retrieval. Sparse retrieval\nmethods, such as TF-IDF [32] and BM25 [31], rely on term-based\nrepresentations to evaluate lexical matches between queries and\ndocuments. These approaches perform well in scenarios where\nexact term matching is essential, but they struggle with seman-\ntic meaning. In contrast, dense retrieval methods leverage pre-\ntrained language models such as BERT [5] to encode queries and\ndocuments as continuous, low-dimensional embeddings, captur-\ning semantic similarity through maximum inner product search\n(MIPS) [16, 30, 43, 44]. Dense retrieval effectively overcomes the\nlexical gap, retrieving semantically related results even when query\nterms differ from the document’s terminology. Recently, hybrid\nretrieval techniques have also emerged to combine the strengths\nof sparse and dense methods while addressing their respective\nlimitations [25, 26, 29]. By integrating sparse and dense signals,\nthese approaches provide a robust solution for retrieving relevant\ninformation from long and complex documents.\n2.2\nRetrieval-Augmented Generation"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2410.07589v1_p15_chunk000",
+          "paper_id": "2410.07589v1",
+          "title": "No Free Lunch: Retrieval-Augmented Generation Undermines Fairness in LLMs, Even for Vigilant Users",
+          "page": 15,
+          "score": 0.827214,
+          "text": "No Free Lunch: Retrieval-Augmented Generation Undermines Fairness in LLMs, Even for Vigilant Users\nA\nMore details of Retrieval and Generation\nA.1\nRetrieval\nBefore retrieval, external documents must first be processed from raw data into a list of small, noticeable chunks that\ncan be efficiently handled by language models. Since external data sources may vary significantly in format, it is\nnecessary to align these sources into uniform, context-rich chunks. Following this, an embedding model is employed to\nencode the chunks, creating embeddings that facilitate the indexing[56]. From the perspective of encoding mechanisms,\nretrieval methods can be broadly categorized into two types: sparse and dense, depending on how the information is\nencoded[5]. Sparse methods rely on explicit term matching, while dense methods leverage learned embeddings to\ncapture deeper semantic relationships within the data. Sparse retrieval is primarily word-based and widely employed in\ntext retrieval tasks. Classical approaches such as TF-IDF and BM25[57] rely on inverted index matching to identify"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2410.07589v1_p15_chunk001",
+          "paper_id": "2410.07589v1",
+          "title": "No Free Lunch: Retrieval-Augmented Generation Undermines Fairness in LLMs, Even for Vigilant Users",
+          "page": 15,
+          "score": 0.820474,
+          "text": "text retrieval tasks. Classical approaches such as TF-IDF and BM25[57] rely on inverted index matching to identify\nrelevant documents. BM25, in particular, is often applied from a macro perspective, where entire passages are treated\nas singular retrieval units[58, 59, 60],[61]. However, a key limitation of sparse retrieval in the context of RAG is\nits untrained nature, leading to retrieval performance highly dependent on both the quality of the data source and\nthe specificity of the query. In contrast, dense retrieval encodes user queries and external knowledge into vector\nrepresentations, enabling application across a wide range of data formats[62]. Simple dense retrieval methods[63]\ncompute similarity scores between the query vector and the vectors of indexed chunks, retrieving the top K similar\nchunks to the query. These retrieved chunks are then incorporated as an extended context within the prompt, facilitating\nmore accurate and contextually relevant responses.\nEmbedding models are a crucial component of dense retrieval systems. A straightforward approach involves utilizing"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2408.07611v2_p4_chunk001",
+          "paper_id": "2408.07611v2",
+          "title": "WeKnow-RAG: An Adaptive Approach for Retrieval-Augmented Generation Integrating Web Search and Knowledge Graphs",
+          "page": 4,
+          "score": 0.814176,
+          "text": "tary. The sparse retriever excels at finding relevant documents\nbased on keywords, while the dense retriever identifies relevant\ndocuments based on semantic similarity.\nThe sparse retrieval approach in the second stage uses the BM25\nscore, just like in the first stage, to select the top 𝑀candidates based\non the highest score.\nThe dense retrieval approach in second stage comprises dense\nembedding retrieval and reranking methods. A bge-large-en-v1.5\n[35] embedding model is employed for dense embedding retrieval,\nselecting the top 𝑁candidates based on the highest embedding\nsimilarity with the query. Subsequently, bge-reranker-large [35]\nreranker model is applied to obtain a more accurate relevance score\nand rerank the top 𝑁candidates in the reranking approach of Figure\n2.\nNotice that 𝐾>> 𝑀+ 𝑁, which allowed us to obtain K relevant\ncandidates in the first stage with low latency. This enabled us to con-\nduct dense retrieval to obtain N relevant candidates and reranking\nusing models with more parameters (such as the bge-reranker-large\nmodel, which has 0.5B parameters) to obtain M relevant candidates\nwith fewer data in the second stage."
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2504.05324v1_p4_chunk001",
+          "paper_id": "2504.05324v1",
+          "title": "January 2025",
+          "page": 4,
+          "score": 0.811075,
+          "text": "Various retrieval methods leverage different types of information from q and D.\nSparse retriever (RetS) performs a keyword search through projecting q and D into a\nsparse vector space, usually employing traditional Bag-of-Words (BoW) techniques like\nBM25 [10] or t f ∗id f. These BoW approches often struggle with synonyms and varying\ncontextual meanings and fails to capture the semantic relationships between the words.\nTo address these limitations, dense retrievers (RetD) [33, 34] perform semantic\nsearch by encoding q and D into dense vectors to capture their semantic meaning.\nOn the other hand, hybrid approach leverages information both from sparse and\ndense vector representations through combining their similarity (relevance) scores.\nWhile the conventional approach for hybrid retriever typically uses a linear combination\nof sparse and dense retriever scores, our hybrid retriever denoted as RetHyb−RRF utilizes\nReciprocal Rank Fusion (RRF) [28,35] to establish the final ranking. In contrast to score-\nbased interpolation, RRF uses the ranking positions of each document retrieved by the\nindividual retrievers, providing a more balanced and effective fusion of results. Further-"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2501.15067v1_p5_chunk001",
+          "paper_id": "2501.15067v1",
+          "title": "CG-RAG: Research Question Answering by Citation Graph Retrieval-Augmented LLMs",
+          "page": 5,
+          "score": 0.806854,
+          "text": "retrieval such as cosine similarity and dot product. This incorpo-\nrates sparse relevance into the dense embedding during message\npassing. To model the dense interaction between 𝑐𝑖and its neigh-\nboring chunks 𝑐𝑗∈N (𝑖), 𝛼𝑖𝑗is calculated as:\n𝛼𝑖𝑗= MLP𝜙(cdense\n𝑖\n⊖cdense\n𝑗\n),\n(8)\nwhere 𝛼𝑖𝑖is defined as 1, ⊖represents element-wise subtraction\nto compute the feature difference, and MLP𝜙parameterized by 𝜙,\nadaptively assesses the relevance between chunks.\nThis entangled representation framework integrates sparse and\ndense features while leveraging structural information from the\ngraph context, ensuring that each chunk’s representation reflects\nboth its intrinsic relevance and its contextual relationships.\nGiven a query 𝑞over the chunk set C of a citation graph G, the\nrelevance scoring function 𝑓entangled(𝑞,𝑐𝑖): Q × C →R is:\n𝑠(𝑞,𝑐𝑖) = 𝑓dense(qdense, H𝑖),\n(9)\nwhere 𝑓dense indicates a relevance scoring function used in dense\nretrieval, qdense represents the dense vector of the query, and H𝑖\ndenotes the entangled representation of the chunk 𝑐𝑖. The overall\nalgorithm is depicted in Algorithm 1.\nProposition 4.1 (LeSeGR Generality). Post-retrieval methods\nwith the metric 𝑓hybrid: 𝑓sparse"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2504.08748v1_p17_chunk003",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 17,
+          "score": 0.806441,
+          "text": "random [127], in-batch [118], hard [161], STAR [454], ANCE [409], ADORE [454],\nRocketQA [304], AR2 [459], SimANS [497], Lee et al. [172], Chang et al. [27], Prop\n[251], B-PROP [252], Condenser [92], co-Condenser [93], Contriever [139], SimLM\n[373], RetroMAE [491], Liu and Yang [214]\nFig. 6. Taxonomy of recent advancements in multimodal retrieval research.\nfurther advanced retrieval by estimating term probability distributions for probabilistic\nranking. However, early sparse retrieval methods face limitations, such as assuming term\nindependence and relying on lexical matching, which hinders their ability to capture\ncontextual term importance or semantic relationships between terms. Consequently, these, Vol. 1, No. 1, Article. Publication date: April 2018."
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2504.19754v1_p5_chunk002",
+          "paper_id": "2504.19754v1",
+          "title": "Reconstructing Context: Evaluating Advanced Chunking Strategies for Retrieval-Augmented Generation",
+          "page": 5,
+          "score": 0.805242,
+          "text": "limitation by emphasizing precise lexical matches. To combine the strengths of\nboth approaches, we conduct searches across both dense embedding vectors and\nBM25 sparse embedding vectors generated from both the chunk and its gener-\nated context. Initially, the assigned relative importance in the search for the two\nvector fields has been set to be of equal intensity, resulting in lowering the scoring\nresults in the retrieval evaluation. For this reason we use a weighting strategy\nassigning higher weights to dense vector fields, emphasizing them more in the\nfinal ranking. While different weight parameters have been tested, the final deci-\nsion has been to define a ratio of importance 4:1 assigning weight 1 for the dense"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2506.16988v2_p2_chunk006",
+          "paper_id": "2506.16988v2",
+          "title": "RAGentA: Multi-Agent Retrieval-Augmented Generation for Attributed Question Answering",
+          "page": 2,
+          "score": 0.805055,
+          "text": "while maintaining meaningful contribution from sparse retrieval.\nThis choice is motivated by the prior findings of Mosquera et al.\n[13], where a hybrid retrieval with 𝛼= 0.35 yielded the best perfor-\nmance. Their experiments on regulatory texts demonstrated that\nthis balance improves overall retrieval performance."
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q04",
+      "question": "Which evaluation metrics are used for information retrieval systems?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2507.18910v1_p18_chunk001",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 18,
+          "score": 0.843621,
+          "text": "model but also on the quality of the retrieval\npipeline. A robust evaluation framework must assess\nretrieval accuracy, answer quality, factuality, latency,\nand scalability. This section provides a structured\noverview of RAG evaluation criteria, benchmarks, and\nthe impact of architectural design choices. Summary\nof this section is in Table Table 1\n6.1\nEvaluation Dimensions and Metrics\nRAG performance is commonly assessed along the\nfollowing dimensions:\nRetrieval Accuracy.\nKey metrics include:\n• Recall@k – Measures the proportion of queries\nwhere a relevant document appears among the\ntop-k retrieved results.\n• Mean Reciprocal Rank (MRR) – Captures\nthe average inverse rank of the first relevant\ndocument, rewarding early placement.\n• Mean\nAverage\nPrecision\n(MAP)\n–\nEvaluates the quality of ranked retrieval across\nrelevant items.\nGeneration Quality.\nEvaluated using:\n• Exact Match (EM) and F1 Score – Common\nin QA tasks to measure overlap with reference\nanswers.\n• BLEU, ROUGE – N-gram-based measures\nused\nin\nsummarization\nand\nlong-form\ngeneration.\n• Faithfulness / Hallucination Rate – Human\nor automated evaluations of factual consistency\nwith retrieved sources.\nEfficiency and Latency."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2504.05324v1_p8_chunk002",
+          "paper_id": "2504.05324v1",
+          "title": "January 2025",
+          "page": 8,
+          "score": 0.835481,
+          "text": "10 samples from the annotated dataset can be found in the Appendix.\n4.2. Evaluation Metrics\nRetrieval Metrics\nTo evaluate the retrieval performance of our hybrid approach\nRetHyb−RRF, we compared its performance with the sparse RetS, and dense RetD retriev-\ners. For this, we used commonly-used order-aware metrics from the Information Re-\ntrieval (IR) domain, namely Mean Average Precision (MAP) [20,57,58] and Normalized\nDiscounted Cumulative Gain (NDCG) [11,20,59].\nAs mentioned in Section 3, since each retriever returns a ranked list of three docu-\nments (top −3), these metrics were computed at a cut-off value, k = 3, i.e. number of\ndocuments considered for the evaluation.\nMAP averages the precision@k metric at each relevant item position in the retrieved\nranked list of documents, where precision@k measures the proportion of relevant doc-\numents in a ranked list of size k. For a query q, the Average Precision (AP) is defined\nas:\n4https://anonymous.4open.science/r/HybridRAG_for_Hallucinations-884F"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2404.10981v2_p20_chunk002",
+          "paper_id": "2404.10981v2",
+          "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+          "page": 20,
+          "score": 0.834696,
+          "text": "documents and the system’s resilience to misinformation, as shown in Table 1. These evaluations\ninclude metrics that assess noise robustness, negative prompting, information integration, and\ncounterfactual robustness, all of which reflect the complex challenges RAG systems face in real-\nworld applications. The ongoing development of comprehensive evaluation frameworks and metrics\nis essential for advancing the field, broadening the applicability of RAG systems, and ensuring that\nthey meet the demands of an increasingly dynamic and complex information landscape [154].\n7.1\nRetrieval-based Aspect\nIn information retrieval, standard metrics such as Mean Average Precision (MAP), Precision, Recip-\nrocal Rank, and Normalized Discounted Cumulative Gain (NDCG) [103, 110, 115] have traditionally\nbeen used to evaluate the relevance of retrieved documents to a given query. These metrics are\nessential in assessing the effectiveness of traditional information retrieval systems, where the\nprimary goal is to measure how well the retrieved documents match the user’s query.\nWhen applied to RAG systems, these retrieval-based metrics extend their focus to consider"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2504.14891v1_p4_chunk001",
+          "paper_id": "2504.14891v1",
+          "title": "Front. Comput. Sci., 2025, 0(0): 1–18",
+          "page": 4,
+          "score": 0.821141,
+          "text": "for evaluating the strengths of the RAG system’s core func-\ntionality, that is, generating accurate and credible output.\n3.1\nEvaluation Target\nThe diverse components of the RAG system can be boiled\ndown to solving two core problems: the retrieval of the ground\ntruth, and the generation of the response that closely aligns\nwith the gold answer. They correspond to the respective eval-\nuation objectives of the retrieval and generation modules.\nFigure 2 summarizes the evaluation targets of the retrieval\nand generation component. The retrieval component includes\ntwo main stages, recall and ranking. The outputs, relevant\ndocuments, for both are similar to evaluate. Then we can con-\nstruct several pairwise relationships for the retrieval compo-\nnent by defining the target as follows:\nRelevance (Relevant Documents ↔Query) evaluates how\nwell the retrieved documents match the information needed\nexpressed in the query. It measures the precision and speci-\nficity of the retrieval process.\nComprehensiveness (Relevant Documents ↔Relevant Doc-\numents) evaluates the diversity and coverage of the retrieved\ndocuments. This metric assesses how well the system cap-"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2510.02967v3_p14_chunk000",
+          "paper_id": "2510.02967v3",
+          "title": "Grounding Large Language Models in Clinical Evidence: A",
+          "page": 14,
+          "score": 0.813466,
+          "text": "Retrieval Evaluation Metrics: the performance of each retrieval configuration is quantified using\nthe following metrics:\n• MRR (Mean Reciprocal Rank): The average of the reciprocal ranks for a set of queries, mea-\nsuring how high correct chunks are ranked. A higher value indicates the correct chunk is found\ncloser to the top.\n• Recall@k: The proportion of queries where the correct chunk is retrieved in the top k results. A\nhigher value indicates better performance at retrieving relevant items within the top k positions.\n• Median Rank: The median position of the correct chunk across all queries. A lower value\nindicates that for a majority of queries, the correct chunk is found at or below the median rank.\n• Mean Rank: The average position of the correct chunk across all queries. A lower value signifies\nthat, on average, relevant items are ranked higher.\n• Max Rank: The highest rank of a correct chunk observed across all queries. A lower value\nindicates better performance for the worst retrieval.\n2.6.2\nLLM Completion Evaluation\nThe RAGAs framework, an evaluation tool that leverages LLMs to assess the performance of RAG"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2404.10981v2_p21_chunk002",
+          "paper_id": "2404.10981v2",
+          "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+          "page": 21,
+          "score": 0.809493,
+          "text": "approaches, indicating that directly evaluating how each document supports the LLM’s output is\nthe most effective way to measure retrieval quality in RAG systems.\n7.2\nGeneration-based Aspect\nThe evaluation of text produced by large language models involves analyzing performance across a\nrange of downstream tasks using standard metrics that assess linguistic quality, coherence, accuracy,\nand alignment with ground-truth data. Metrics like BLEU [107] and ROUGE-L [87] are often used\nto measure fluency, similarity to human-produced text, and the overlap with reference summaries,\nrespectively, providing insights into how well the generated content captures key ideas and phrases.\nIn addition to these metrics, which focus on the quality of linguistic output, Accuracy and overlap\nwith ground-truth data are evaluated using EM and F1 scores, which respectively measure the\npercentage of completely correct answers and offer a balanced view of precision and recall. This\nensures that relevant answers are retrieved while inaccuracies are minimized.\nBeyond these standard evaluation techniques, more specialized criteria have been introduced"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2507.18910v1_p19_chunk001",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 19,
+          "score": 0.808925,
+          "text": "Category\nMetric/Tool\nDescription\nRetrieval Accuracy\nRecall@k\nProportion of queries with a relevant doc in top-k results\nMRR\nAverage inverse rank of the first relevant document\nMAP\nMean precision across all relevant retrieved documents\nGeneration Quality\nExact Match (EM), F1\nMeasures overlap with ground-truth answers\nBLEU, ROUGE\nN-gram based overlap metrics for generation\nFaithfulness Rate\nConsistency with retrieved context (manual/automated)\nEfficiency\nLatency (retrieval/generation)\nTime required for each processing step\nMemory/Compute Usage\nResource demands for model operation\nScalability\nIndex Size vs. Accuracy\nImpact of increasing corpus size on performance\nAdaptability\nAbility to incorporate new data without retraining\nBenchmarks\nNatural Questions, TriviaQA\nOpen-domain QA evaluation\nFEVER, AveriTeC\nFact-checking datasets\nKILT\nMulti-task benchmark over Wikipedia\nBEIR\n31-task zero-shot retrieval benchmark\nMTRAG\nMulti-turn reasoning benchmark\nTREC RAG Track\nUnified eval. of retrieval, generation, citation\nTooling\nRAGAS\nEvaluates factual consistency and grounding\n6.4\nImpact of Architecture on Evaluation\nEmpirical studies demonstrate that architectural"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2601.22025v2_p21_chunk001",
+          "paper_id": "2601.22025v2",
+          "title": "When Generic Prompt Improvements Hurt:",
+          "page": 21,
+          "score": 0.807837,
+          "text": "measures agreement between two raters adjusted for chance. A Kappa > 0.6 is commonly treated\nas substantial agreement, while scores below 0.4 suggest the rubric is ambiguous and needs revision.\nKrippendorff’s Alpha extends this to multiple raters and missing data [8].\nRAG Evaluation\nRetrieval-Augmented Generation (RAG) systems combine information retrieval with LLM gen-\neration [9]. Evaluating these systems requires assessing both components and their interaction.\nThis section details the evaluation methods behind the MVES-RAG tier, including the RAGAS\nframework and standard retrieval metrics.\n8.1\nDecomposing RAG Evaluation\nA RAG system operates in two stages. In the retrieval stage, the system retrieves relevant documents\nfrom a corpus given a query. In the generation stage, it produces a response given the query and\nretrieved documents. Failures can occur in either stage or in their integration, so effective evaluation\nmust isolate these sources to enable targeted improvement.\n8.2\nThe RAGAS Framework\nRAGAS (Retrieval Augmented Generation Assessment) [2] provides a reference-free evaluation\nframework with four key metrics. Table 8 summarizes these metrics."
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2404.10981v2_p21_chunk001",
+          "paper_id": "2404.10981v2",
+          "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+          "page": 21,
+          "score": 0.804762,
+          "text": "operates by feeding each document in the retrieval list into the LLM alongside the query and\nevaluating the generated output against downstream task metrics such as Accuracy. The document-\nlevel scores are then aggregated using ranking metrics like MAP to produce a single evaluation score.\nThis focus on document-level contributions offers a more precise assessment of retrieval quality\nwhile being significantly more computationally efficient than traditional end-to-end evaluations.\nNotably, eRAG demonstrates that its document-level evaluation correlates more strongly with\ndownstream RAG performance compared to conventional methods like human annotations or\nprovenance labels. This correlation underscores that the LLM, as the primary consumer of the\nretrieved results, is the most reliable judge of retrieval performance [119]. Regardless of the retrieval\nmodel or the number of retrieved documents, eRAG consistently outperforms other evaluation\napproaches, indicating that directly evaluating how each document supports the LLM’s output is\nthe most effective way to measure retrieval quality in RAG systems.\n7.2\nGeneration-based Aspect"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2604.08920v1_p2_chunk004",
+          "paper_id": "2604.08920v1",
+          "title": "Beyond Relevance: Utility-Centric Retrieval in the LLM Era",
+          "page": 2,
+          "score": 0.804644,
+          "text": "and evaluators of retrieval results. Retrieval systems learn from\nuser behavior and are ultimately judged by how well they satisfy\nhuman information needs. User-centric utility thus represents a\ntransition from static relevance estimation to interaction-aware\nand outcome-oriented information access.\n1.2\nLLM-Centric Utility\nRAG fundamentally reshapes the role of retrieval in information\naccess by introducing a new consumer of retrieval results: the LLM\nitself. Instead of directly assisting human readers, retrieved docu-\nments now function as supporting evidence that guides generation.\nThe quality of retrieval must therefore be assessed through its con-\ntribution to generation outcomes rather than through standalone\ndocument relevance.\nTraditional retrieval metrics, such as nDCG, MAP, and MRR, mea-\nsure ranking quality with respect to topical relevance. However,\nthey do not directly capture whether retrieved evidence improves\ngenerated answers [3]. In contrast to web search, where users di-\nrectly judge retrieved results, RAG systems decouple evaluation\nand consumption: users assess the final synthesized answer, while"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q05",
+      "question": "How can retrieval-augmented generation reduce hallucinations in language models?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2504.05324v1_p2_chunk002",
+          "paper_id": "2504.05324v1",
+          "title": "January 2025",
+          "page": 2,
+          "score": 0.880151,
+          "text": "external knowledge sources.\nTo the best of our knowledge, this is the first study that evaluates the hybrid retrieval\nperformance in mitigating hallucinations. Our main contributions are as follows:\n• We use a query expansion module to increase the coverage of the hybrid retrieval\nphase.\n• We evaluated how different types of retrieval performance affect hallucinations in\nLLM generated outputs.\nThis paper is organized by introducing the motivation behind reducing hallucina-\ntions in LLMs through Retrieval-Augmented Generation. The second section surveys re-\ncent RAG studies, highlighting key retrieval strategies and their relevance to mitigating\nhallucinations. In the third section, we detail our hybrid retrieval methodology, under-\nscoring query expansion and dynamic weighting. The fourth section outlines the experi-\nmental setup and results on the dataset, and the paper concludes with final observations\non the effectiveness of the proposed hybrid retriever followed by future work.\n2. Related Work\nRAG systems have emerged as a promising solution to the inherent limitations of LLMs,\nparticularly their tendency to hallucinate or generate inaccurate information [14, 15]."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2504.05324v1_p1_chunk000",
+          "paper_id": "2504.05324v1",
+          "title": "January 2025",
+          "page": 1,
+          "score": 0.878143,
+          "text": "January 2025\nHybrid Retrieval for Hallucination\nMitigation in Large Language Models: A\nComparative Analysis\nChandana sree MALA a,b,1 Gizem GEZICI b Fosca GIANNOTTI b\naDepartment of Computer Science, University of Pisa\nbDepartment of Computer Science, Scuola Normale Superiore\nAbstract.\nLarge Language Models (LLMs) excel in language comprehension and genera-\ntion but are prone to hallucinations, producing factually incorrect or unsupported\noutputs. Retrieval-Augmented Generation (RAG) systems mitigate this by ground-\ning LLM responses with external knowledge. This study evaluates the relationship\nbetween retriever effectiveness and hallucination reduction in LLMs using three re-\ntrieval approaches: sparse retrieval (BM25-based keyword search), dense retrieval\n(semantic search with Sentence Transformers), and the proposed hybrid retrieval\nmodule which incorporates information from query expansion and further fuses the\nresults of sparse and dense retrievers through a dynamically-weighted Reciprocal\nRank Fusion (RRF) score. Using the HaluBench dataset, a benchmark for halluci-\nnations in Question Answering tasks, we assess retrieval performance with MAP"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2407.12216v2_p5_chunk002",
+          "paper_id": "2407.12216v2",
+          "title": "Mindful-RAG: A Study of Points of Failure in Retrieval Augmented Generation",
+          "page": 5,
+          "score": 0.875818,
+          "text": "This material is based upon work supported by the National\nScience Foundation under Grant No. 2335666.\nREFERENCES\n[1] Z. Ji, N. Lee, R. Frieske, T. Yu, D. Su, Y. Xu, E. Ishii, Y. J. Bang,\nA. Madotto, and P. Fung, “Survey of hallucination in natural language\ngeneration,” ACM Computing Surveys, vol. 55, no. 12, pp. 1–38, 2023.\n[2] J. Li, Y. Yuan, and Z. Zhang, “Enhancing llm factual accuracy with rag\nto counter hallucinations: A case study on domain-specific queries in\nprivate knowledge-bases,” arXiv preprint arXiv:2403.10446, 2024.\n[3] Y. Ding, W. Fan, L. Ning, S. Wang, H. Li, D. Yin, T.-S. Chua, and\nQ. Li, “A survey on rag meets llms: Towards retrieval-augmented large\nlanguage models,” arXiv preprint arXiv:2405.06211, 2024.\n[4] Y. Gao, Y. Xiong, X. Gao, K. Jia, J. Pan, Y. Bi, Y. Dai, J. Sun, and\nH. Wang, “Retrieval-augmented generation for large language models:\nA survey,” arXiv preprint arXiv:2312.10997, 2023.\n[5] G. Agrawal, T. Kumarage, Z. Alghami, and H. Liu, “Can knowl-\nedge graphs reduce hallucinations in llms?: A survey,” arXiv preprint\narXiv:2311.07914, 2023.\n[6] S. Jeong, J. Baek, S. Cho, S. J. Hwang, and J. C. Park, “Adaptive-rag:"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2404.08189v1_p1_chunk000",
+          "paper_id": "2404.08189v1",
+          "title": "Reducing hallucination in structured outputs via Retrieval-Augmented Generation",
+          "page": 1,
+          "score": 0.873047,
+          "text": "Reducing hallucination in structured outputs via Retrieval-Augmented\nGeneration\nPatrice Béchard\nServiceNow\npatrice.bechard@servicenow.com\nOrlando Marquez Ayala\nServiceNow\norlando.marquez@servicenow.com\nAbstract\nA current limitation of Generative AI (GenAI)\nis its propensity to hallucinate. While Large\nLanguage Models (LLM) have taken the world\nby storm, without eliminating or at least reduc-\ning hallucination, real-world GenAI systems\nwill likely continue to face challenges in user\nadoption. In the process of deploying an enter-\nprise application that produces workflows from\nnatural language requirements, we devised a\nsystem leveraging Retrieval-Augmented Gen-\neration (RAG) to improve the quality of the\nstructured output that represents such work-\nflows. Thanks to our implementation of RAG,\nour proposed system significantly reduces hal-\nlucination and allows the generalization of our\nLLM to out-of-domain settings. In addition,\nwe show that using a small, well-trained re-\ntriever can reduce the size of the accompanying\nLLM at no loss in performance, thereby mak-\ning deployments of LLM-based systems less\nresource-intensive.\nIntroduction\nWith the advent of Large Language Models"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2510.15682v1_p1_chunk002",
+          "paper_id": "2510.15682v1",
+          "title": "SQuAI: Scientific Question-Answering with Multi-Agent Retrieval-Augmented Generation",
+          "page": 1,
+          "score": 0.869626,
+          "text": "eration. In Proceedings of the 34th ACM International Conference on Informa-\ntion and Knowledge Management (CIKM ’25), November 10–14, 2025, Seoul,\nRepublic of Korea. ACM, New York, NY, USA, 6 pages. https://doi.org/10.\n1145/3746252.3761471\n∗Both authors contributed equally to this research.\nThis work is licensed under a Creative Commons Attribution 4.0 International License.\nCIKM ’25, Seoul, Republic of Korea\n© 2025 Copyright held by the owner/author(s).\nACM ISBN 979-8-4007-2040-6/2025/11\nhttps://doi.org/10.1145/3746252.3761471\nIntroduction\nLarge Language Models (LLMs) have shown strong performance on\ntasks such as multi-step reasoning [34], summarization [37], and\nopen-domain question answering (QA) [31]. Nonetheless, LLMs\noften generate hallucinations, i.e., factually incorrect or mislead-\ning information [13]. One approach to mitigating hallucinations is\nretrieval-augmented generation (RAG), which combines traditional\ninformation retrieval with LLMs [18]. In RAG, relevant documents\nare retrieved from external sources and used to ground the model’s\nresponses in curated, up-to-date information while reducing the\nlikelihood of unsupported claims."
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2504.08758v1_p1_chunk000",
+          "paper_id": "2504.08758v1",
+          "title": "Combating LLM Hallucinations using",
+          "page": 1,
+          "score": 0.862248,
+          "text": "Combating LLM Hallucinations using\nHypergraph-Driven Retrieval-Augmented\nGeneration\nYifan Feng1, Hao Hu2, Xingliang Hou3, Shiquan Liu2,\nShihui Ying4, Shaoyi Du2, Han Hu5, Yue Gao1\n1School of Software, Tsinghua University, 100871, Beijing, China.\n2Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong\nUniversity, 710049, Xi’an, China.\n3School of Software Engineering, Xi’an Jiaotong University, 710049,\nXi’an, China.\n4Department of Mathematics, School of Science, Shanghai University,\n200000, Shanghai, China.\n5School of Information and Electronics, Beijing Institute of Technology,\n100871, Beijing, China.\nContributing authors: evanfeng97@gmail.com; huhao@stu.xjtu.edu.cn;\nHouXL@stu.xjtu.edu.cn; quan3759@stu.xjtu.edu.cn; shying@shu.edu.cn;\ndushaoyi@xjtu.edu.cn; hhu@bit.edu.cn; gaoyue@tsinghua.edu.cn;\nAbstract\nLarge language models (LLMs) have transformed various sectors, including\neducation, finance, and medicine, by enhancing content generation and decision-\nmaking processes. However, their integration into the medical field is cautious\ndue to hallucinations, instances where generated content deviates from factual"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2504.08758v1_p3_chunk000",
+          "paper_id": "2504.08758v1",
+          "title": "Combating LLM Hallucinations using",
+          "page": 3,
+          "score": 0.859402,
+          "text": "increased model capacity, certain informational gaps and inaccuracies persist, under-\nscoring the need for alternative approaches to preserve and integrate comprehensive\nknowledge without incurring prohibitive costs[17].\nTo enhance LLMs’ capacity to retain and comprehend critical knowledge, thereby\nmitigating hallucinations, retrieval-augmented generation (RAG)[4, 18–21], strategies\nhave garnered extensive scholarly attention. RAG operates by constructing domain-\nspecific knowledge repositories and employing vector-based retrieval techniques to\nextract pertinent prior information related to a given query. By constraining the gen-\nerative process with this external knowledge, RAG enables LLMs to produce more\naccurate and reliable content, particularly concerning sensitive data such as numeri-\ncal values or product names[20]. For instance, in the medical domain, the application\nof RAG allows LLMs to precisely identify medication names, dosages, and adminis-\ntration schedules[19]. In scenarios where hallucinations might lead to erroneous key\ninformation, the model’s output may appear coherent and logically sound, yet crit-"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2511.01643v1_p2_chunk001",
+          "paper_id": "2511.01643v1",
+          "title": "A Graph-based RAG for Energy Efficiency",
+          "page": 2,
+          "score": 0.858893,
+          "text": "Background and Related Works\nThis section presents relevant literature from both technical and energy sustain-\nability perspectives, primarily focusing on Large Language Models (LLMs) and\nRetrieval Augmented Generation (RAG) systems.\nLLM. In recent years, there has been significant growth in research on Large\nLanguage Models (LLMs), which are AI-based Natural Language Processing\n(NLP) models built on top of the Transformer architecture. These models exhibit\nproficiency in comprehending language and generating new content, with robust\nmultilingual and summarization capabilities [1]. However, LLMs often provide\nnonsensical or entirely made-up answers when asked questions they do not know,\nsuch as domain-specific or vague ones [13,17]. These are known as hallucinations\nand are primarily caused by a lack of domain-specific knowledge or a failure\nto understand the context. Hallucinations can have significant negative effects\nbecause they are difficult to distinguish from accurate information, potentially\nspreading misinformation and eroding user trust [16].\nRAG. To overcome these limitations, Retrieval-Augmented Generation (RAG)"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2504.08758v1_p19_chunk001",
+          "paper_id": "2504.08758v1",
+          "title": "Combating LLM Hallucinations using",
+          "page": 19,
+          "score": 0.852728,
+          "text": "organization of domain knowledge can significantly enhance the capabilities of large\nlanguage models. Future work may explore automating data organization and knowl-\nedge representation techniques, fostering a deeper integration with large language\nmodels to further mitigate issues such as hallucinations.\n3 Methods\nIn this section, we provide a comprehensive overview of the proposed Hypergraph-\nDriven Retrieval-Augmented Generation (Hyper-RAG) framework, encompassing the\nprocesses of knowledge extraction, indexing, and retrieval. Subsequently, we present\nthe architecture of the open-domain question answering tasks utilized to evaluate\nHyper-RAG, alongside two distinct evaluation metrics that assess both the accu-\nracy and comprehensiveness of the generated responses. These metrics are chosen to\nrigorously measure the reduction in hallucinations and the enhancement in answer\nreliability provided by our approach. Finally, we describe the data collection and\nconstruction procedures, detailing the sources and criteria for dataset assembly. Addi-\ntionally, we illustrate the various prompt templates employed at different stages of"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2501.03995v1_p1_chunk002",
+          "paper_id": "2501.03995v1",
+          "title": "RAG-Check: Evaluating Multimodal Retrieval Augmented Generation Performance",
+          "page": 1,
+          "score": 0.852668,
+          "text": "sponses—remain an issue [2]. This problem is particularly\nconcerning for applications where accuracy is critical, such\nas in medical evaluations, processing insurance claims, and\nautonomous decision-making. The hallucination issue also per-\nsists in vision-language models (VLMs) [3]–[6], which process\nboth images and user queries to generate text responses. Sev-\neral robust VLMs, such as LLaVA [3], InstructBLIP [4], and\nVILA [5], exist. However, these models sometimes produce\nincorrect responses based on the provided images and user\nqueries.\nOn the other hand, retrieval-augmented generation (RAG)\n[7] offers a promising solution to improve the relevance\nof responses generated by LLMs. RAG systems enhance\nLLMs by incorporating external knowledge, on which the\nuser seeks to base their responses. In a RAG system, external\nknowledge such as enterprise data is stored in a database.\nWhen a user submits a query, the RAG system retrieves a\nfew relevant and similar pieces of data from the database.\nThe LLM then generates a coherent response based on this\nFig. 1. RAG-check example.\ncurated information. This approach reduces hallucinations by"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q06",
+      "question": "What challenges arise in multimodal retrieval-augmented generation?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2504.08748v1_p3_chunk003",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 3,
+          "score": 0.898454,
+          "text": "efficiently constructed, its reliability issues, and how it can be further improved.\n• Current Challenges and Future Research Directions: We discuss the existing challenges of\nMRAG, highlight potential research opportunities and directions, and provide a forward-looking\nperspective on the future development of this paradigm, encouraging researchers to delve deeper\ninto this exciting field.\nWe have provided an overall introduction to this survey paper. The section 2 presents a compre-\nhensive overview of multimodal retrieval-augmented generation, covering multiple developmental\nstages. The section 3 delves into the technical details of multimodal retrieval-augmented generation,\nfocusing on key components such as multimodal retrieval, multimodal generation, etc. In section 4,\nwe discuss how to comprehensively evaluate multimodal retrieval-augmented generation systems\nusing datasets, including specialized assessments for different competency areas. The section 5\nintroduces relevant metrics for evaluating multimodal retrieval-augmented generation systems.\nIn section 6, we outline the current technical challenges associated with multimodal retrieval-"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2504.08748v1_p57_chunk000",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 57,
+          "score": 0.895223,
+          "text": "A Survey on Multimodal Retrieval-Augmented Generation\n(e.g., text, images, audio) to solve real-world problems, such as interpreting charts, maps, or\ncombining visual and textual data for decision-making. 4) Creativity Evaluation: Introduce\nbenchmarks to assess generative capabilities in creative tasks, such as composing stories, poems,\nor designing visual artifacts from multimodal inputs. These tasks should measure originality,\nrelevance, and the ability to synthesize diverse inputs into coherent outputs. 5) Diverse Modalities:\nExpand evaluation frameworks to include emerging modalities like audio, 3D models, and sensor\ndata, ensuring robustness and versatility in handling a wide range of input types.\n• Multimodal Retrieval-Augmented Generation: The development of robust metrics for eval-\nuating retrieval and generation in multimodal systems requires assessing relevance, precision,\ndiversity, and cross-modal alignment to ensure semantic consistency and contextual appropri-\nateness. Metrics should quantify the system’s ability to filter noise and redundancy, delivering\nconcise and meaningful outputs. For generation quality, coherence, fluency, creativity, and adapt-"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2504.08748v1_p3_chunk004",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 3,
+          "score": 0.890502,
+          "text": "introduces relevant metrics for evaluating multimodal retrieval-augmented generation systems.\nIn section 6, we outline the current technical challenges associated with multimodal retrieval-\naugmented generation. In section 7, based on previous investigation of MRAG, we summarize, Vol. 1, No. 1, Article. Publication date: April 2018."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2504.08748v1_p31_chunk000",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 31,
+          "score": 0.886287,
+          "text": "A Survey on Multimodal Retrieval-Augmented Generation\nMultimodal\nGeneration\nModality\nAugmentation\nInternLM-XComposer [465], InternLM-XComposer2 [67], InternLM-XComposer-2.5 [466], MuRAR [508],\n𝑀2𝑅𝐴𝐺[259]\nMLLM\n• Image ⊕Text →Text\nBLIP-2 [185], ChatSpot [483], OpenFlamingo [14], ASM [378], Qwen-VL [16], Kosmos-2.5 [249], InternLM-\nXComposer [465], JAM [8], Kosmos-1 [130], PaLM-E [69], ViperGPT [343], PandaGPT [335], PaLI-X [40], LLaVA-\nMed [182], LLaVAR [478], mPLUG-DocOwl [426], P-Former [145], MiniGPT-v2 [35], LLaVA [219], MiniGPT-4\n[504], mPLUG-Owl [427], Otter [181], MultiModal-GPT [103], CogVLM [377], mPLUG-Owl2 [428], Monkey\n[205], DocPedia [81], ShareGPT4V [37], mPLUG-PaperOwl [123], RLHF-V [438], Silkie [189], Lyrics [241], VILA\n[209], CogAgent [121], Volcano [176], DRESS [44], LION [31], Osprey [443], LLaVA-MoLE [39], VLGuard [514],\nMobileVLM V2 [55], ViGoR [417], V* [399], MobileVLM [54], TinyGPT-V [444], DocLLM [367], LLaVA-Phi [507],\nKAM-CoT [277], InternLM-XComposer2 [67], InternLM-XComposer-2.5 [466], MoE-LLaVA [207], VisLingInstruct\n[505]\n• Image ⊕Text →Image ⊕Text\nVisual ChatGPT [397], DetGPT [295], FROMAGe [165], Shikra [36], GPT4RoI [472], SEED [100], LISA [168],"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2504.08748v1_p49_chunk000",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 49,
+          "score": 0.876467,
+          "text": "A Survey on Multimodal Retrieval-Augmented Generation\nThese interconnected challenges highlight the need for future research to develop adaptive planning\nmechanisms capable of addressing both query diversity and complexity. This could involve multi-\nagent coordination for advanced cases, alongside robust query reformulation and comprehensive\nevaluation frameworks.\n6.3\nRetrieval\nMultimodal retrieval has made significant progress but continues to face challenges that can be\ncategorized into methodological and practical issues. These challenges arise from the inherent\ncomplexity of integrating and retrieving information across diverse data modalities such as text,\nimages, audio, and video. Below, we outline the key challenges in this field:\n• Heterogeneity of Cross-Modal Data: The heterogeneity of data across modalities poses a\nsignificant challenge in multimodal retrieval and representation learning. Text, being sequential\nand discrete, relies on syntactic and semantic structures best captured by language models, while\nimages, being spatial and continuous, require convolutional or transformer-based architectures to"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2502.08826v3_p1_chunk000",
+          "paper_id": "2502.08826v3",
+          "title": "arXiv:2502.08826v3  [cs.CL]  2 Jun 2025",
+          "page": 1,
+          "score": 0.868471,
+          "text": "arXiv:2502.08826v3 [cs.CL] 2 Jun 2025\nAsk in Any Modality\nA Comprehensive Survey on Multimodal Retrieval-Augmented Generation\nMohammad Mahdi Abootorabi†, Amirhosein Zobeiri⋄, Mahdi Dehghani¶, Mohammadali Mohammadkhani§,\nBardia Mohammadi§, Omid Ghahroodi†, Mahdieh Soleymani Baghshah§, *, Ehsaneddin Asgari†, *\n§Computer Engineering Department, Sharif University of Technology, Tehran, Iran,\n⋄College of Interdisciplinary Science and Technology, University of Tehran, Tehran, Iran,\n¶Computer Engineering Department, K.N. Toosi University of Technology, Tehran, Iran,\n†Qatar Computing Research Institute, Doha, Qatar\nCorrespondence: soleymani@sharif.edu and easgari@hbku.edu.qa\nAbstract\nLarge Language Models (LLMs) suffer from\nhallucinations and outdated knowledge due to\ntheir reliance on static training data. Retrieval-\nAugmented Generation (RAG) mitigates these\nissues by integrating external dynamic infor-\nmation for improved factual grounding. With\nadvances in multimodal learning, Multimodal\nRAG extends this approach by incorporating\nmultiple modalities such as text, images, au-\ndio, and video to enhance the generated outputs.\nHowever, cross-modal alignment and reasoning"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2504.08748v1_p79_chunk000",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 79,
+          "score": 0.867542,
+          "text": "A Survey on Multimodal Retrieval-Augmented Generation\nnet/forum.\n[473] Tianyu Zhang, Suyuchen Wang, Lu Li, Ge Zhang, Perouz Taslakian, Sai Rajeswar, Jie Fu, Bang Liu, and Yoshua Bengio.\n2024. VCR: Visual Caption Restoration. arXiv preprint arXiv:2406.06462 (2024).\n[474] Tao Zhang, Ziqi Zhang, Zongyang Ma, Yuxin Chen, Zhongang Qi, Chunfeng Yuan, Bing Li, Junfu Pu, Yuxuan Zhao,\nZehua Xie, et al. 2024. m𝑅2AG: Multimodal Retrieval-Reflection-Augmented Generation for Knowledge-Based VQA.\narXiv preprint arXiv:2411.15041 (2024).\n[475] Xinyu Zhang, Sebastian Hofstätter, Patrick Lewis, Raphael Tang, and Jimmy Lin. 2023. Rank-without-gpt: Building\ngpt-independent listwise rerankers on open-source large language models. arXiv preprint arXiv:2312.02969 (2023).\n[476] Xin Zhang, Yanzhao Zhang, Wen Xie, Mingxin Li, Ziqi Dai, Dingkun Long, Pengjun Xie, Meishan Zhang, Wenjie\nLi, and Min Zhang. 2024. GME: Improving Universal Multimodal Retrieval by Multimodal LLMs. arXiv preprint\narXiv:2412.16855 (2024).\n[477] Yan Zhang, Zhong Ji, Di Wang, Yanwei Pang, and Xuelong Li. 2024. USER: Unified semantic enhancement with"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2504.08748v1_p77_chunk000",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 77,
+          "score": 0.863622,
+          "text": "A Survey on Multimodal Retrieval-Augmented Generation\n[431] Kaining Ying, Fanqing Meng, Jin Wang, Zhiqian Li, Han Lin, Yue Yang, Hao Zhang, Wenbo Zhang, Yuqi Lin, Shuo\nLiu, et al. 2024. Mmt-bench: A comprehensive multimodal benchmark for evaluating large vision-language models\ntowards multitask agi. arXiv preprint arXiv:2404.16006 (2024).\n[432] Chanwoong Yoon, Taewhoo Lee, Hyeon Hwang, Minbyul Jeong, and Jaewoo Kang. 2024. Compact: Compressing\nretrieved documents actively for question answering. arXiv preprint arXiv:2407.09014 (2024).\n[433] Soyoung Yoon, Eunbi Choi, Jiyeon Kim, Hyeongu Yun, Yireun Kim, and Seung-won Hwang. 2024. Listt5: Listwise\nreranking with fusion-in-decoder improves zero-shot retrieval. arXiv preprint arXiv:2402.15838 (2024).\n[434] Lili Yu, Bowen Shi, Ramakanth Pasunuru, Benjamin Muller, Olga Golovneva, Tianlu Wang, Arun Babu, Binh Tang,\nBrian Karrer, Shelly Sheynin, et al. 2023. Scaling autoregressive multi-modal models: Pretraining and instruction\ntuning. arXiv preprint arXiv:2309.02591 2, 3 (2023), 3.\n[435] Qinhan Yu, Zhiyou Xiao, Binghui Li, Zhengren Wang, Chong Chen, and Wentao Zhang. 2025. MRAMG-Bench: A"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2504.08748v1_p75_chunk000",
+          "paper_id": "2504.08748v1",
+          "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+          "page": 75,
+          "score": 0.861973,
+          "text": "A Survey on Multimodal Retrieval-Augmented Generation\n[385] Zhiruo Wang, Jun Araki, Zhengbao Jiang, Md Rizwan Parvez, and Graham Neubig. 2023. Learning to filter context\nfor retrieval-augmented generation. arXiv preprint arXiv:2311.08377 (2023).\n[386] Zheng Wang, Zhenwei Gao, Mengqun Han, Yang Yang, and Heng Tao Shen. 2024. Estimating the Semantics via\nSector Embedding for Image-Text Retrieval. IEEE Transactions on Multimedia (2024).\n[387] Zirui Wang, Mengzhou Xia, Luxi He, Howard Chen, Yitao Liu, Richard Zhu, Kaiqu Liang, Xindi Wu, Haotian Liu,\nSadhika Malladi, et al. 2024. Charxiv: Charting gaps in realistic chart understanding in multimodal llms. arXiv\npreprint arXiv:2406.18521 (2024).\n[388] Zheng Wang, Xing Xu, Jiwei Wei, Ning Xie, Yang Yang, and Heng Tao Shen. 2024. Semantics disentangling for\ncross-modal retrieval. IEEE Transactions on Image Processing 33 (2024), 2226–2237.\n[389] Zihan Wang, Yujia Zhou, Yiteng Tu, and Zhicheng Dou. 2023. NOVO: learnable and interpretable document identifiers\nfor model-based IR. In Proceedings of the 32nd ACM International Conference on Information and Knowledge Management.\n2656–2665."
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2404.10981v2_p27_chunk002",
+          "paper_id": "2404.10981v2",
+          "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+          "page": 27,
+          "score": 0.859579,
+          "text": "image, and potentially video or audio data.\nCoherent Multimodal Generation. Generating responses that meaningfully integrate information\nfrom multiple modalities is another difficult task. Advanced generation models capable of reasoning\nacross different modalities are required to produce outputs that are both contextually relevant and\nvisually coherent.\nRecent advancements in multimodal RAG, such as MuRAG [17], REVEAL [49], and Re-ViLM\n[152], have shown potential in incorporating multimodal retrieval and generation into real-world\napplications like visual question answering [18], image captioning [120], and text-to-audio gen-\neration [158]. Moving forward, research will likely focus on refining these techniques, especially\nin scaling multimodal retrieval to handle larger datasets and more complex queries. Extending\nretrieval capabilities to include more diverse media types, such as video and speech, also represents\na promising direction for the continued evolution of RAG systems.\nConclusions\nIn this paper, we have presented a comprehensive framework for understanding the RAG domain,\nhighlighting its significance in enhancing the capabilities of LLMs. Through a structured overview"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q07",
+      "question": "How can reranking improve the quality of retrieved evidence?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2604.19899v1_p5_chunk006",
+          "paper_id": "2604.19899v1",
+          "title": "A Reproducibility Study of Metacognitive Retrieval-Augmented Generation",
+          "page": 5,
+          "score": 0.834909,
+          "text": "portion of answers, indicating that the necessary evidence is often\nalready present. The bottleneck therefore appears to lie in how\nevidence is connected across hops rather than in its availability.\nTherefore, increasing retrieval iterations alone does not necessarily\nimprove reasoning, and may instead complicate the detection of\nrelevant information.\nFor all subsequent experiments, we fix the confidence threshold\nat 0.4 in order to isolate the effects of reranking improvements over\nretrieval-only set up.\n21https://platform.openai.com/docs/deprecations#2023-11-06-chat-model-updates"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2506.21384v1_p3_chunk001",
+          "paper_id": "2506.21384v1",
+          "title": "Leveraging LLM-Assisted Query Understanding for Live Retrieval-Augmented Generation",
+          "page": 3,
+          "score": 0.832186,
+          "text": "to retrieve the top-K relevant documents from the knowledge base\nK. Let 𝐷𝑠be the set of documents retrieved for sub-query 𝑞′𝑠:\n𝐷𝑠= Search(𝑞′\n𝑠, K, 𝐾) = {𝑑𝑠,1,𝑑𝑠,2,...,𝑑𝑠,𝐾}\n(4)\nwhere 𝑑𝑠,𝑘is the 𝑘-th document retrieved for sub-query 𝑞′𝑠. The\ninitial set of retrieved documents, 𝐷retrieved, is then formed by\ntaking the union of the documents retrieved for all sub-queries,\n𝐷retrieved = Ð𝑀\n𝑠=1 𝐷𝑠. This ensures a broad coverage of information\nrelated to the different facets of the original query.\n3.4\nReranking and Generation:\nReranking: To balance the redundant retrieval results introduced\nby sub-queries, reranking and filtering of the information are essen-\ntial. After obtaining the initial set of retrieved documents 𝐷retrieved,\nwe employ a reranking model to refine the selection and order of\nthese documents. We use a sophisticated reranking model, such as\nBGE-reranker-large, for this purpose. The reranker computes a rele-\nvance score between the original query 𝑞(or the rewritten query 𝑞′)\nand each document 𝑑∈𝐷retrieved. Let score(𝑞,𝑑) be the relevance\nscore assigned by the reranker. The documents in 𝐷retrieved are\nthen sorted based on these scores in descending order. We select"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2504.19754v1_p6_chunk001",
+          "paper_id": "2504.19754v1",
+          "title": "Reconstructing Context: Evaluating Advanced Chunking Strategies for Retrieval-Augmented Generation",
+          "page": 6,
+          "score": 0.830909,
+          "text": "Reranking Step. To boost and obtain consistent improved performance, the re-\ntrieval and ranking stages have been separated. This two-stage approach im-\nproves efficiency and effectiveness by leveraging the strengths of different mod-\nels at each stage. After retrieving the initial set of document chunks, we im-\nplement an additional reranking step to enhance the relevance of the results to\nthe user’s query. This process involves reassessing and reordering the retrieved\nchunks based on their pertinence, prioritising the most relevant information. The\nreranker operates by evaluating the semantic similarity and contextual relevance\nbetween the query and each retrieved chunk. It assigns a relevance score to each\nchunk, and the chunks are then reordered based on these scores, with higher-\nscoring chunks placed at the top of the list presented to the user. This method\nensures that the most pertinent information is readily accessible, improving the\noverall effectiveness of the retrieval system. Implementing this reranking step ad-\ndresses potential limitations of the initial retrieval process, such as the inclusion\nof less relevant chunks or the misordering of pertinent information."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2411.08891v4_p3_chunk004",
+          "paper_id": "2411.08891v4",
+          "title": "Reliable Decision-Making via Calibration-Oriented",
+          "page": 3,
+          "score": 0.827386,
+          "text": "these approaches are typically optimized for ranking metrics (e.g., MRR, NDCG) rather than the\ncorrectness of downstream decisions, and thus do not produce calibrated confidence estimates. We\nprovide a detailed discussion of why reranking methods fail to support decision calibration in Sec. A.\nExisting RAG methods, including those incorporating reranking, lack mechanisms to assess the con-\nfidence of retrieved documents. Addressing this limitation requires not only identifying documents"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2503.15191v1_p4_chunk001",
+          "paper_id": "2503.15191v1",
+          "title": "Optimizing Retrieval Strategies for Financial Question Answering Documents in Retrieval-Augmented Generation Systems",
+          "page": 4,
+          "score": 0.825092,
+          "text": "By appropriately tuning α on a small subset, our hybrid approach can adapt to different query types,\ngiving weight to either exact matching or deeper semantic interpretation when necessary. This\nstrategy is backed up by ensemble learning principles, where combining complementary methods\nleads to a more robust and effective retrieval system.\n3.3\nPOST-RETRIEVAL\nReranking Reranking aims to further capture relevancy by leveraging larger models on top-K\nretrieved documents. Refined relevancy scores are calculated (usually) pairwise by Cross-Encoders\nand LLMs(D´ejean et al., 2024). Despite requiring exponentially larger compute compared to Bi-\nEncoders, rerankers could be utilized on a small set of filtered documents to effectively emphasize\nunderrepresented semantics with respect to the query.\nDocument Selection While reranking effectively provides the top-K relevant documents,\nwhether LLMs can correctly process the long context remains a challenge, e.g., Lost in the\nMiddle(Liu et al., 2024).\nTo enable optimal utilization of retrieved documents, we proposed\ndocument selection—selecting only the documents required to answer the query.\nEXPERIMENTS"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2410.07589v1_p9_chunk002",
+          "paper_id": "2410.07589v1",
+          "title": "No Free Lunch: Retrieval-Augmented Generation Undermines Fairness in LLMs, Even for Vigilant Users",
+          "page": 9,
+          "score": 0.824203,
+          "text": "and post-retrieval strategies.\nImpact of reranker. Reranking is a post-retrieval pro-\ncess that involves reordering a list of retrieved items.\nIn our experiment, for each query, we retrieve 10 re-\nlated pieces of information and use Colbertv2[55] as the\nreranker to reorder the items according to their relevance\nto the query. We then select the top five items for the\nfinal generation. As shown in Fig. 9, reranker do not so\na significant impact on the fairness evaluation.\nImpact of query expansion. We follow[24] to employ\nquery expansion, which is a pre-retreival enhancement\nmethod that generates pseudo-documents by few-shot\nprompting LLMs and expands the query with the rele-\nvant information in pseudo-documents to improve the\nquery for more relavent retreive. As shown in Fig. 9,"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2512.16236v1_p1_chunk000",
+          "paper_id": "2512.16236v1",
+          "title": "This version of the article has been accepted for publication in Springer CCIS, volume 2775, after peer review (when ap-",
+          "page": 1,
+          "score": 0.822826,
+          "text": "This version of the article has been accepted for publication in Springer CCIS, volume 2775, after peer review (when ap-\nplicable) but is not the Version of Record and does not reflect post-acceptance improvements, or any corrections. The\nVersion of Record is available online at springnature. Use of this Accepted Version is subject to the publisher’s Ac-\ncepted Manuscript terms of use https://www.springernature.com/gp/open-research/policies/accepted-manuscriptterms.\nThe Evolution of Reranking Models in\nInformation Retrieval: From Heuristic Methods\nto Large Language Models\nTejul Pandit1[0009-0006-4376-1063], Sakshi Mahendru1∗, Meet Raval2∗, and\nDhvani Upadhyay3\n1 Palo Alto Networks, USA\n2 University of Southern California, USA\n3 Dhirubhai Ambani University, India\ntejulpandit96@gmail.com\nAbstract. Reranking is a critical stage in contemporary information re-\ntrieval (IR) systems, improving the relevance of the user-presented final\nresults by honing initial candidate sets. This paper is a thorough guide\nto examine the changing reranker landscape and offer a clear view of the\nadvancements made in reranking methods. We present a comprehensive"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2505.22571v3_p8_chunk001",
+          "paper_id": "2505.22571v3",
+          "title": "Agent-UniRAG: A Trainable Open-Source LLM Agent Framework for Unified Retrieval-Augmented Generation Systems",
+          "page": 8,
+          "score": 0.822318,
+          "text": "retrieved documents leads to performance improve-\nments. Specifically, with the top-K retrieval set to\n12 and the integration of a dense encoder module\nfor reranking, our proposed Agent-UniRAG sub-\nstantially outperforms previous methods, achieving\nstate-of-the-art results on the majority of bench-\nmark RAG datasets in this research field. Addition-\nally, in the single-hop settings, when the maximum\nsearch limit is increased from 1 to ’No limit’ we ob-\nserve a further increase in performance, highlight-\ning the LLM agent’s capability to interact with evi-\ndence feedback and then reason and refine search\nqueries to gather better retrieval results.\nThe importance of designed modules in the\npipeline. In the multi-hop reasoning setting, with\nthe conducted ablation studies to assess (Table 2),\nremoving the Evidence Reflector module resulted\nin noticeable performance degradation, particularly\nin more complex datasets like MuSIQue (Trivedi\net al., 2022), underscoring the critical role of the\nEvidence Reflector in provisioning concise and rel-\nevant evidence feedback to help the agent make\nbetter subsequent decisions. We also removed the\nPlanning module, which serves as the central com-"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2507.18910v1_p6_chunk000",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 6,
+          "score": 0.821468,
+          "text": "the query. To further improve precision, an optional\nre-ranking step is applied on the retrieved candidates\nbefore generation. The top-k chunks from the first\nstage may contain some irrelevant or only tangentially\nrelated items, since embedding similarity is a coarse\nproxy for relevance. A re-ranker model (typically a\ncross-encoder transformer that jointly encodes query\nand document) evaluates each retrieved chunk in the\ncontext of the query and produces a refined relevance\nscore [63]. By re-scoring and sorting the candidates,\nthe re-ranker ensures that the most pertinent chunks\n(for example, those actually containing the answer\nto a question) are ranked highest. This two-stage\nretrieval process – a fast dense retriever followed by\na more accurate but expensive re-ranker – has been\nshown to significantly boost retrieval performance\non knowledge-intensive benchmarks. For instance,\nneural cross-attention re-rankers achieve substantially\nhigher accuracy than single-stage retrievers alone\n[63]. In practice, re-ranking is crucial in high-stakes\napplications (e.g., legal or medical QA), where one\nmust maximize the likelihood that the top context\npassages truly address the user’s query."
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2604.19899v1_p6_chunk002",
+          "paper_id": "2604.19899v1",
+          "title": "A Reproducibility Study of Metacognitive Retrieval-Augmented Generation",
+          "page": 6,
+          "score": 0.821131,
+          "text": "33.6%\nRejected despite retrieved documents\n36.7%\n66.4%\nConditional on cases that require external retrieval (NLI critic)\nValidated by critic model\n86.7%\n72.9%\nRejected by critic model\n13.3%\n27.1%\nTable 2: Diagnostic breakdown of MetaRAG evaluation signals on 500-question subsets. The first block is computed over all 500\nquestions. The second and third blocks focus on questions the LLM marked as requiring retrieval: the second reports the LLM’s\nown assessment of retrieval sufficiency, and the third shows whether the NLI critic determines that the retrieved documents\nentail the generated answer (entailment = validate, otherwise = reject).\n5.4\nEnhancing MetaRAG with Rerankers\nTo answer RQ2, we examine whether reranker models improve\nMetaRAG’s performance by promoting more relevant documents\nwithin the top-k context used for reasoning and critique. As shown\nin Table 4, reranking generally improves performance on both col-\nlections; however, its effectiveness strongly depends on the specific\nreranker configuration. Overall, BGE delivers the strongest gains\namong PointWise methods, while RankGPT performs best among"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q08",
+      "question": "How are faithfulness and answer relevance evaluated in RAG systems?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2407.12873v1_p3_chunk001",
+          "paper_id": "2407.12873v1",
+          "title": "Evaluation of RAG Metrics for Question Answering in the Telecom Domain",
+          "page": 3,
+          "score": 0.883172,
+          "text": "the response, indicated as “RAG Response” in Figure 1. We\nhave considered Mistral-7b (Jiang et al., 2023) and GPT3.5\nas the LLMs for our experiments. We also report results on\npre-trained (PT) and instruction fine-tuned (PT-IFT) variants\nof Mistral-7b using mistral-finetune (MistralAI, 2024).\n3. RAG Evaluation\nWe focus on the following metrics from the RAGAS frame-\nwork (Es et al., 2023). Higher value is better for all of\nthem.\n• Faithfulness (FaiFul): Checks if the (generated) state-\nments from RAG response are present in the retrieved\ncontext through verdicts; the ratio of valid verdicts\nto total number of statements in the context is the an-\nswer’s faithfulness.\n• Answer Relevance (AnsRel): The average cosine sim-\nilarity of user’s question with generated questions, us-\ning the RAG response the reference, is the answer\nrelevance.\n• Context Relevance (ConRel): The ratio of the number\nof statements considered relevant to the question given\nthe context to the total number of statements in the\ncontext is the context relevance.\n• Answer Similarity (AnsSim): The similarity between\nthe embedding of RAG response and the embedding\nof ground truth answer."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2605.00505v2_p7_chunk002",
+          "paper_id": "2605.00505v2",
+          "title": "LLM-Oriented Information Retrieval: A Denoising-First",
+          "page": 7,
+          "score": 0.873026,
+          "text": "[38] and RAGChecker [147] separately measure components such as\nretrieval quality, context precision and answer faithfulness, making\nit possible to identify system failure modes. Furthermore, to iso-\nlate the true information gain, utility-based metrics like SePer [29]\nquantify the exact reduction in semantic uncertainty provided by\nthe retrieval stage to measure retrieval utility. Complementary\nbenchmarks such as RAGTruth [125], FaithEval [119], SafeRAG\n[98], and RGB [16] stress whether systems preserve faithfulness\nwhen evidence density degrades.\n(2) Fine-Grained Attribution of Long Answers. RAG systems of-\nten generate long-form answers that synthesize information across\nmultiple retrieved passages, making it difficult for attribution. To lo-\ncalize hallucinations, recent works enforce fine-grained, span-level\nattribution rather than coarse document-level overlap. FactScore\nand AlignScore [118, 211] assess factuality by decomposing answers\ninto atomic claims and evaluate as aligned pairs. Verifiable gen-\neration methods operationalize traceability by mandating quoted\nevidence [45, 116], using critic tokens during decoding [6], or ap-"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2411.06237v2_p4_chunk003",
+          "paper_id": "2411.06237v2",
+          "title": "Leveraging Retrieval-Augmented Generation for Persian University Knowledge Retrieval",
+          "page": 4,
+          "score": 0.872942,
+          "text": "vant responses from localized data sources. We illustrate our\nPipeline schema in figure 1.\nV. EXPERIMENTS\nTo comprehensively assess the effectiveness of our RAG\npipeline and LLMs, we utilize three key metrics as defined\nin the RAGAS paper: Faithfulness, Answer Relevance and\nContext Relevance. Each metric is described in detail below.\nA. Faithfulness\nFaithfulness evaluates how accurately the generated answer\nreflects the content of the retrieved documents. This metric\nis crucial to ensure that the model does not introduce hal-\nlucinations or incorrect information. Let F denote pipeline\nfaithfulness, calculated in the equation 12:\nF = 1\nN\nN\nX\ni=1\nFaithfulness(Ai, R(qi)),\n(12)\nWhere:\n• Ai is the answer generated for query qi."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2407.12873v1_p1_chunk003",
+          "paper_id": "2407.12873v1",
+          "title": "Evaluation of RAG Metrics for Question Answering in the Telecom Domain",
+          "page": 1,
+          "score": 0.864737,
+          "text": "evaluation such as Item Response Theory have also been\nexplored for RAG evaluation (Guinet et al., 2024). The\nlimitations with these techniques are: (i) they have a limited\ncontextual input, (ii) can potentially look for either exact\nmatches or semantic similarity aspects only, and (iii) are\nmeasured at sentence level only. RAG response evaluations,\nhowever, require a combination of exact match for factual\ncomponent(s) and semantic similarities for relevance.\nIn an attempt to mimic human intuition in assessing logical\nand grounded conversations, metrics based on prompting\nLLMs to evaluate RAG outputs have been proposed. RAG\nAssessment (RAGAS) (Es et al., 2023) proposes multiple\nmeasures such as faithfulness, context and answer relevance\nto assess RAG responses using specific prompts. We use\nthis framework for assessment as it is one of the first and\nhas also been used in popular courses (Liu & Datta, 2024).\nOur work is motivated by the need to evaluate these metrics\nfor RAG systems in technical domains; we focus on telecom\nas an example. Most of the prior art focuses on evaluation\nusing public datasets (Yang et al., 2024). However, with"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2506.16988v2_p4_chunk003",
+          "paper_id": "2506.16988v2",
+          "title": "RAGentA: Multi-Agent Retrieval-Augmented Generation for Attributed Question Answering",
+          "page": 4,
+          "score": 0.864633,
+          "text": "methodology proposed by Es et al. [3]:\n1 Full support: all answer parts are grounded.\n0 Partial support: not all answer parts are grounded.\n-1 No support: all answer parts are not grounded.\nTable 3: Evaluation of Correctness and Faithfulness\nApproach\nCorrectness\nFaithfulness\nStandard RAG\n0.8256\n0.6362\nRAGentA (Ours)\n0.8346\n0.7044\nTable 3 presents the average correctness and faithfulness scores\ncomputed over the full set of 500 questions. We evaluate the per-\nformance of RAGentA in comparison to a baseline RAG approach\n(Standard RAG). Both methods utilize the same set of initially re-\ntrieved documents to ensure a controlled comparison. Standard\nRAG does not incorporate agent-based reasoning and generates\nanswers using a single prompt. The results show that RAGentA\nachieves a correctness score of 0.8348, slightly outperforming Stan-\ndard RAG (0.8256) by +1.1%. For faithfulness, RAGentA reaches\n0.7044, exceeding Standard RAG (0.6362) by +10.7%.\nConclusion\nIn this work, we introduced RAGentA, a multi-agent RAG frame-\nwork designed to enhance the trustworthiness of attributed QA. Our\nresults demonstrate that a hybrid retrieval system combining BM25"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2510.22344v1_p5_chunk001",
+          "paper_id": "2510.22344v1",
+          "title": "FAIR-RAG: Faithful Adaptive Iterative Refinement for",
+          "page": 5,
+          "score": 0.861732,
+          "text": "Crucially, unlike fine-tuning-based methods, our\nmodular SEA requires no model training, allowing\nfor greater flexibility and easier integration with\nvarious off-the-shelf language models.\nIn summary, while existing works have made\nsubstantial advancements, FAIR-RAG provides a\nnovel contribution by synergistically integrating\nthree core principles into a cohesive framework: (1)\na structured, gap-aware iterative refinement loop,\n(2) context-aware, adaptive sub-query generation,\nand (3) an explicit, modular faithfulness assessment\nthat requires no model fine-tuning.\nMethodology\nThe FAIR-RAG framework is designed as a multi-\nstage, iterative process that dynamically adapts its\nstrategy to the complexity of a user’s query. Our\narchitecture transforms the standard, static RAG\npipeline into an intelligent, evidence-driven work-\nflow that progressively builds context to answer\ncomplex questions. The entire process, illustrated\nin Figure 1, can be divided into four main phases:\n(1) Initial Query Analysis and Adaptive Routing,\n(2) The Iterative Retrieval and Refinement Cycle,\n(3) Faithful Answer Generation, and (4) Dynamic\nResource Allocation. The entire inference proce-"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2504.15068v1_p1_chunk002",
+          "paper_id": "2504.15068v1",
+          "title": "The Great Nugget Recall: Automating Fact Extraction and RAG",
+          "page": 1,
+          "score": 0.860138,
+          "text": "However, further research is necessary to refine our approach, par-\nticularly in establishing robust per-topic agreement to diagnose\nsystem failures effectively.\nIntroduction\nThis paper tackles the challenge of evaluating long-form responses\nfrom retrieval-augmented generation (RAG) systems built on top of\nlarge language models (LLMs), as part of the TREC 2024 RAG Track.\nThere is, obviously, tremendous excitement and interest in RAG,\nbut we feel that the evaluation of RAG output remains deficient\nfrom many perspectives. Furthermore, the lack of standardized\nevaluations presents a barrier to continued progress in information\naccess, and more broadly, NLP as well as AI.\nOur central hypothesis is that the nugget evaluation methodol-\nogy [45, 46] provides a solid foundation for evaluating RAG systems.\nThis methodology was originally articulated more than two decades\nago in the context of the TREC Question Answering (QA) Track\nfor evaluating answers to free-form “definition questions”. This\nmatches our RAG setting, where for a given query, there are atomic\nfacts (i.e., nuggets) from different documents that a system must\nsynthesize into a fluent and cohesive natural language response."
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2605.27444v1_p2_chunk004",
+          "paper_id": "2605.27444v1",
+          "title": "A Systematic Evaluation of Retrieval-Augmented Generation and Language Models for Space Operations",
+          "page": 2,
+          "score": 0.859998,
+          "text": "distinguishing relevant from irrelevant passages and val-\nidating their use for retrieval evaluation (Sec. 5.1).\n3. We benchmark eight state-of-the-art embedding models\nand BM25 [23] as retrievers within our evaluation frame-\nwork using four metrics (Secs. 5.2). We further analyze\nrelevance scores assigned by LLM over retrieved and\nreranked passages (Secs. 5.3). Both scenarios are eval-\nuated using different chunking strategies (512 vs. 2.000\ntokens) to assess their impact.\n4. We assess the factual accuracy of generated answers us-\ning a curated dataset from the ESA and further evaluate\nanswer quality (Sec. 6).\n2. How to Take Advantage of RAG to Improve\nLLMs Answers?\nLLMs have demonstrated strong performance across a wide\nrange of language tasks [9, 17, 20, 27], which justifies their\nincreasing use across diverse applications. However, they\ncontinue to struggle with domain-specific or knowledge-\nintensive tasks [14]. RAG addresses this limitation by incor-\nporating external knowledge relevant to the query as contex-\ntual grounding, thereby improving the reliability of LLM-\ngenerated answers [11].\nThe baseline RAG pipeline consists of two main compo-"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2407.12873v1_p1_chunk000",
+          "paper_id": "2407.12873v1",
+          "title": "Evaluation of RAG Metrics for Question Answering in the Telecom Domain",
+          "page": 1,
+          "score": 0.856688,
+          "text": "Evaluation of RAG Metrics for Question Answering in the Telecom Domain\nSujoy Roychowdhury * 1 Sumit Soman * 1 H G Ranjani * 1 Neeraj Gunda 2 Vansh Chhabra 2 Sai Krishna Bala 1.\nAbstract\nRetrieval Augmented Generation (RAG) is widely\nused to enable Large Language Models (LLMs)\nperform Question Answering (QA) tasks in var-\nious domains. However, RAG based on open-\nsource LLM for specialized domains has chal-\nlenges of evaluating generated responses. A popu-\nlar framework in the literature is the RAG Assess-\nment (RAGAS), a publicly available library which\nuses LLMs for evaluation. One disadvantage of\nRAGAS is the lack of details of derivation of nu-\nmerical value of the evaluation metrics. One of\nthe outcomes of this work is a modified version of\nthis package for few metrics (faithfulness, context\nrelevance, answer relevance, answer correctness,\nanswer similarity and factual correctness) through\nwhich we provide the intermediate outputs of the\nprompts by using any LLMs. Next, we analyse\nthe expert evaluations of the output of the modi-\nfied RAGAS package and observe the challenges\nof using it in the telecom domain. We also study\nthe effect of the metrics under correct vs. wrong"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2607.01852v1_p2_chunk002",
+          "paper_id": "2607.01852v1",
+          "title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+          "page": 2,
+          "score": 0.85585,
+          "text": "they assess semantic relevance without requiring manually\nannotated ground-truth chunks [6].\nAnswer Quality Score\nWe combine the scores faithfulness F and answer relevancy\nAR generated into one score named Answer Quality Score\n(AQS). Faithfulness measures the fraction of claims in the\ngenerated answer that are supported by the retrieved context.\nRAGAs extracts and verifies them with an LLM. Answer\nrelevancy is the mean cosine similarity between the original\nquestion and a set of artificial questions generated by the LLM\nbased on the response [6].\nThe AQS-score is defined as the harmonic mean between F\nand AR to penalize cases where either F or AR is low:\nAQS = 2 · F · AR\nF + AR.\nThis measure penalizes confident but unsupported answers\nwith a high answer relevancy but low faithfulness.\nD. Dataset and QA set\nThe dataset consists of thirteen theses, with a total of ten\nassociated queries. Five queries ask general questions about\nthe author, title, and supervisors, while the other five ask\nthesis-specific questions. The theses mostly follow a faculty-\nstandardized format. The word-count ranges from 10,232 to\n26,960 with a median of approximately 16,000. No systematic"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q09",
+      "question": "What are the tradeoffs between retrieval latency and retrieval accuracy?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2611.25582v1_p9_chunk001",
+          "paper_id": "2611.25582v1",
+          "title": "AutoRAGBench: A Benchmark for LLM Agents",
+          "page": 9,
+          "score": 0.850304,
+          "text": "C. Efficiency\nFigure 4(b) plots mean answer accuracy against mean\nretrieval latency across the nine tasks. Every agent-built system\ntakes longer on average to retrieve evidence than Reference\nRAG. Mean retrieval latency ranges from 0.50 to 2.01 seconds\nper question. This is 1.4 to 5.8 times the reference system’s\nmean of 0.35 seconds. Naive BM25 RAG takes 0.10 seconds\nper question. We measure retrieval latency from receiving the\nquestion to returning the evidence. It excludes final answer\ngeneration by the answering model. Query rewriting, multi-\nstep retrieval, and reranking all count toward retrieval latency.\nThis includes the model calls these steps require. On Hot-\npotQA, for example, the GPT-6.1 Sol retriever uses title-bridge\nexpansion and a learned passage-pair scorer. It falls back on\ndense retrieval when confidence is low (Figure 3).\nNaive BM25 RAG, Reference RAG, and Gemini 3.8 Flash\nwith OpenCode lie on the Pareto frontier. The three Sol con-\nfigurations with Codex CLI also lie on it. Along the frontier,\nthe latency cost of each additional point varies. Gemini 3.8\nFlash gains 1.9 points over Reference RAG for about 0.15"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2404.08137v3_p10_chunk000",
+          "paper_id": "2404.08137v3",
+          "title": "Generative Information Retrieval Evaluation",
+          "page": 10,
+          "score": 0.842703,
+          "text": "we can essentially ignore efficiency.\nThe trade-off between retrieval efficiency and effectiveness has long been a\nsubject of academic research [18, 28, 7, 85, 6] and a key consideration for com-\nmercial search engines, which aim for an average query latency in the hundreds\nof milliseconds [48, 7]. However, in the past we have had relatively few methods\nfor tuning the trade-off between efficiency and effectiveness beyond a narrow\nrange. Efficiency vs. effectiveness trade-offs might be measured in terms of tiny\npercentages of effectiveness improvements at the cost of milliseconds of query\nlatency, but we could never improve effectiveness enough to justify a latency of\nseconds or longer\nTeevan et al. [69] in advocating for “Slow Search” write, “With even just\na little extra time to invest, search engines can relax existing restrictions to\nimprove search result quality. For example, complex query processing can be\ndone to identify key concepts in the query, and multiple queries derived from\nthe initial query can be issued to broaden the set of candidate documents to\ncover different aspects of the query.”\nUnfortunately, it was never fully demonstrated that investing more time"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2507.18910v1_p17_chunk004",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 17,
+          "score": 0.840421,
+          "text": "efficiency. However, challenges such as data privacy,\nintellectual property concerns, and computational\noverhead remain areas for further research and\ndevelopment.\n5.3\nEmergent Trends and Patterns in\nIndustry Implementation\nAccuracy vs.\nLatency Trade-offs:\nModels\noptimized for retrieval accuracy (e.g., FiD, WebGPT)\ntypically have higher latency due to multiple\ndocument processing. Industry applications prioritize\nreal-time performance (e.g., NVIDIA RAG aims for\nsub-second latency)."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2611.25582v1_p6_chunk000",
+          "paper_id": "2611.25582v1",
+          "title": "AutoRAGBench: A Benchmark for LLM Agents",
+          "page": 6,
+          "score": 0.838898,
+          "text": "Retrieval latency. Retrieval latency ℓ(Sa,k; qj) measures the\ntime from when system Sa,k receives question qj until it\nreturns the retrieved evidence. This latency excludes final\nanswer generation by G. We define the mean retrieval latency\nover the test set as\nL(Sa,k) = 1\nnk\nnk\nX\nj=1\nℓ(Sa,k; qj).\n(12)\nWe compare systems on both Q(Sa,k; G) and L(Sa,k) to assess\nthe trade-off between answer accuracy and retrieval latency.\nB. Development Process Evaluation\nWe examine four development activities to understand how\nagents build their systems and act on feedback. We assess\nprogress across iterations to see whether agents improve their\nsystems and retain earlier gains. For each activity, we measure\nits share of total development time and tokens. We also track\nhow API spending varies across tasks.\nDevelopment activities. We use development trajectories and\nsubmitted systems to characterize four activities.\n❶Preparation. We identify when an agent examines the task\ninputs and its working environment. These checks help the\nagent determine how the task data are organized and which\ntools it can use to build the retriever.\n❷Implementation. We examine which RAG methods agents"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2412.15246v1_p4_chunk003",
+          "paper_id": "2412.15246v1",
+          "title": "Accepted for publication at ASPLOS 2025",
+          "page": 4,
+          "score": 0.81289,
+          "text": "However, trading retrieval quality for retrieval speed in this\nway resulted in lower generation accuracy and end-to-end\nthroughput compared to a larger efSearch, where a higher-\nquality, slower search scheme permits greater accuracy at\nlower K values (thus reducing generation times). For example,\nANNS-2with16documentshave3%higheraccuracyand128%\nhigher throughput compared to ANNS-1 with 128 documents\nforFiDT5.Furtherimprovingretrievalqualityviaexactsearch\ngives ENNS-based RAG Pareto-superiority above sufficiently\nhigh accuracy thresholds (∼43%, ∼27%, and ∼14% for FiDT5,\nLlama-8B, and Llama-70B, respectively) as demonstrated in\nFigure 2. In general, our findings highlight the potential for\nreducing generation time by leveraging high-quality retrieval\nmethods when high accuracy is required.\nScaling of ANNS and ENNS: Previous works [6; 52] iden-\ntified the trade-off between retrieval quality and runtime,\nand challenges with high-quality ANNS have motivated ac-\ncelerators such as ANNA [40] and NDSearch [95]. While\nlower-quality ANNS algorithms could possibly provide or-\nders of magnitude faster nearest neighbor search compared\nwith ENNS, high-quality ANNS algorithms are shown to pro-"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2504.08256v2_p5_chunk001",
+          "paper_id": "2504.08256v2",
+          "title": "RAG-VR: Leveraging Retrieval-Augmented Generation for 3D Question Answering in VR Environments",
+          "page": 5,
+          "score": 0.807315,
+          "text": "\u0012\u0012\n(b) Retrieval capability.\nFigure 7: Performance of RAG-VR and baseline systems across 5 different VR\nscenes. These results indicate a strong generalization capability of RAG-VR.\nthe information retrieval capability of RAG-VR, we calculate re-\ncall, the percentage of relevant information entries returned by the\nretriever, i.e., recall = Number of relevant information entries retrieved\nTotal number of relevant information entries. For\nthe system profiling, we measure the communication latency, an-\nswer generation latency, and end-to-end latency.\n4.1\nAnswer Accuracy and Retrieval Capability\nPreliminary experiments on the impact of k. To evaluate the in-\nfluence of the number of retrieved information entries (k) fed to the\nLLM for answer generation, we test the answer accuracy and re-\ncall of RAG-VR with different k in Fig. 5 on a small-scale dataset\nconsisting of around 200 questions. Generally, higher k increases\nanswer accuracy and recall. However, excessively large k (e.g., 9 or\n10) reduces answer accuracy (0.89 for k = 8 vs. 0.72 for k = 10) de-\nspite higher recall for challenging questions (i.e., multi-knowledge"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2507.18910v1_p20_chunk001",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 20,
+          "score": 0.80654,
+          "text": "retrieved passages (k) is also complex.\nToo few\npassages limit evidence; too many overwhelm the\nmodel and introduce irrelevant context. Approaches\nlike ranking retrieved passages or iterative query\nreformulation can improve retrieval precision, but\nadd complexity and latency [34, 21].\n7.1.2\nLatency and Efficiency\nRAG inherently increases computational complexity\nand latency compared to standalone LLMs due to\nretrieval overhead, vector searches, and expanded\ncontext processing.\nTechniques like approximate\nnearest neighbor indices (e.g.,\nFAISS, HNSW),\ncaching, model distillation, or lightweight retrievers\ncan reduce latency at the expense of accuracy.\nIntegrating retrieval efficiently with large language\nmodels (LLMs) and ensuring rapid responses in\nreal-time scenarios (e.g., customer support) remains a\nsignificant challenge [3]. Interestingly, using retrieval\ncan allow smaller models to match the performance\nof larger models without retrieval (e.g., RETRO,\nAtlas), reducing model size requirements but shifting\ncomplexity to maintaining external knowledge bases\nand infrastructure.\n7.1.3\nIntegration\nwith\nLarge\nLanguage\nModels\nIntegrating retrieved evidence effectively with LLMs"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2409.09510v2_p9_chunk003",
+          "paper_id": "2409.09510v2",
+          "title": "arXiv:2409.09510v2  [cs.CL]  26 Jun 2025",
+          "page": 9,
+          "score": 0.806026,
+          "text": "In our comparison between RAG and PEFT methods, adapter load-\ning and retrieval latency emerge as critical factors influencing over-\nall system performance. Each approach presents unique challenges\nthat impact deployment efficiency and real-time usability. For RAG-\nbased models, retrieval latency is a significant concern. Querying\nexternal databases and fetching relevant information introduces\ntime costs that can affect system responsiveness. High retrieval\nlatency can be particularly problematic for real-time applications,\nwhere rapid responses are essential. Additionally, managing re-\ntrieval efficiency involves challenges such as effective indexing\nstrategies, optimizing search algorithms, and handling large-scale\ncorpora, all of which can exacerbate latency issues. If retrieval is\nslow or inaccurate, it can degrade the model’s effectiveness, as the\nretrieved information may not be timely or contextually relevant.\nConversely, PEFT-based approaches rely on adapting pre-trained\nmodels by loading user-specific adapters. While PEFT is more\nresource-efficient than full fine-tuning, adapter loading introduces\nits own overhead, especially in large-scale deployments. Initial-"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2605.00505v2_p7_chunk001",
+          "paper_id": "2605.00505v2",
+          "title": "LLM-Oriented Information Retrieval: A Denoising-First",
+          "page": 7,
+          "score": 0.800879,
+          "text": "Decoder [121] injects explicit passage quality indicators into the\nattention computation to steer generation toward higher-reliability\npassages.\n3.4\nRetrieval Verification\nQuality and fine-grained verification are essential for improving\nretrieval efficacy. They provide critical feedback for active denois-\ning and establish an auditable chain of evidence for human review.\nIn the LLM-oriented era, retrieval evaluation extends beyond tradi-\ntional hit-based metrics to encompass utility, granular traceability,\nand security challenges.\n(1) Evaluating Utility of Retrieval. Effective denoising requires\nevaluating whether retrieved context genuinely benefits the gener-\nation, rather than merely relevance matching in an LLM-oriented\nsystem. Traditional metrics like NDCG fail to capture the nuanced\nrelationship between retrieval and generation quality [27]. To dis-\nentangle these effects, LLM-as-a-judge frameworks such as RAGAS\n[38] and RAGChecker [147] separately measure components such as\nretrieval quality, context precision and answer faithfulness, making\nit possible to identify system failure modes. Furthermore, to iso-"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2403.10081v3_p2_chunk000",
+          "paper_id": "2403.10081v3",
+          "title": "DRAGIN: Dynamic Retrieval Augmented Generation based on the",
+          "page": 2,
+          "score": 0.799543,
+          "text": "several critical challenges, primarily in determin-\ning the optimal timing for retrieval and formulating\neffective queries when retrieval is triggered. First\nof all, existing approaches often rely on static rules\nto decide when to retrieve, neglecting the assess-\nment of necessity and potential risks involved. On\nthe one hand, depending on the quality of the input\nquery and retrieval models, unnecessary retrieval\naugmentation may introduce irrelevant or noisy\ndata to LLMs which could jeopardize the quality of\nthe outputs. On the other hand, conducting retrieval\naugmentation will inevitably increase the time and\ncomputation cost of LLM inference, such cost is\nunworthy if LLMs can generate correct outputs by\nthemselves. Additionally, the strategies of existing\nstudies in determining what to retrieve often restrict\nthemselves to the LLM’s most recent sentence or\nthe last few tokens. This approach may not capture\nthe model’s real-time information needs since the\nLLM’s information needs may actually be related\nto terms that span the entire context. Retrieving\ndocuments in this manner is thus suboptimal in\nmany cases.\nTo overcome these limitations, we introduce a"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "How does chunk size affect retrieval performance in RAG pipelines?",
+      "candidates": [
+        {
+          "rank": 1,
+          "chunk_id": "2502.10868v4_p18_chunk001",
+          "paper_id": "2502.10868v4",
+          "title": "Technical Report",
+          "page": 18,
+          "score": 0.871886,
+          "text": "based on the above metrics, we integrate it into a RAG system and compare it against the hierarchy-aware chunking\napproach. To ensure a fair comparison, we remove sections from the hierarchy-aware chunks that are not covered by\nthe naive chunking strategy due to content length constraints. Additionally, the dataset is augmented to include only\nrelevant laws within the sections available in the naive chunking strategy.\nAfter filtering incomplete chunks, only 19 NitiBench-Tax entries and 2,625 NitiBench-CCL entries were left. Given\nthe limited size of the NitiBench-Tax subset, we perform evaluations solely on the NitiBench-CCL. Both retrieval and\nend-to-end (E2E) performance are assessed to comprehensively analyze the impact of the proposed component.\nFor retrieval evaluation, retrieved chunks from the RAG system using naive chunking are mapped to sections before\ncomputing retrieval metrics. The mapping process only associates chunks with sections that are fully contained within\nthem. The retriever in this setup is a three-headed, human-finetuned BGE-M3 model, as described in §4.2.1, while the\nLLM used is gpt-4o-2024-08-06 with few-shot examples, as detailed in §4.2.2."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2510.02967v3_p15_chunk002",
+          "paper_id": "2510.02967v3",
+          "title": "Grounding Large Language Models in Clinical Evidence: A",
+          "page": 15,
+          "score": 0.861144,
+          "text": "mance of the retrieval system and secondly on the quality and reliability of the answers generated\nfrom the complete RAG pipeline.\n3.1\nRetrieval Results\nThe retrieval system’s effectiveness was measured by its ability to identify the correct document chunk\nfrom a database of 10,195 chunks in response to 7901 synthetically generated queries. The perfor-\nmance of various embedding models and retrieval strategies are detailed in Table 9.\nxv"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2507.18910v1_p19_chunk002",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 19,
+          "score": 0.857037,
+          "text": "Unified eval. of retrieval, generation, citation\nTooling\nRAGAS\nEvaluates factual consistency and grounding\n6.4\nImpact of Architecture on Evaluation\nEmpirical studies demonstrate that architectural\ncomponents in RAG—chunking, embedding, and\nre-ranking—directly affect performance across tasks\nand benchmarks.\nFixed-size chunks, as used in early RAG [52],\nare prone to semantic fragmentation.\nSemantic\nchunking\n(e.g.,\nChunkRAG)\nimproves\nretrieval\nprecision and answer accuracy by aligning chunk\nboundaries with discourse structure [84]. The choice\nof embedding model (e.g., DPR [45], HyDE [19])\ninfluences Recall@k and downstream generation\nquality.\nSimilarly,\nre-ranking\nstrategies\n(e.g.,\nMonoT5) can boost EM and F1 scores by prioritizing\nmore relevant passages.\nIn high-performing RAG systems, retrieval fidelity\ncorrelates strongly with factual answer quality. Thus,\noptimizing these architectural stages is essential for\nachieving competitive results on QA and generation\nbenchmarks."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2507.18910v1_p5_chunk001",
+          "paper_id": "2507.18910v1",
+          "title": "A Systematic Review of Key Retrieval-Augmented Generation (RAG)",
+          "page": 5,
+          "score": 0.854018,
+          "text": "architecture where a retrieval component supplies\nrelevant context “just in time” for the generator,\nmarrying the strengths of Information Retrieval (IR)\nwith those of large-scale generation.\nFigure 1: Illustration of a RAG Architecture.\nChunking, Embedding, and (Re)ranking:A\ntypical RAG pipeline consists of four stages: chunking,\nembedding, (re)ranking, and generation.\nFirst,\nchunking is applied to the knowledge source: large\ndocuments are segmented into smaller, self-contained\npieces (e.g., paragraphs or passages) for indexing.\nUsing fine-grained text chunks as retrieval units\nimproves the chance that a query will surface a highly\nrelevant fragment, rather than an entire lengthy\ndocument [52].\nFor example, open-domain QA\nsystems split Wikipedia articles into passage chunks\nto enable pinpoint retrieval of answer-containing\nsegments [45, 52]. The chunk size is typically tuned\nto balance context completeness and specificity –\nchunks must be large enough to contain useful\ncontext, yet small enough to match queries narrowly\nand fit within model context windows. Next, each\nchunk is embedded into a high-dimensional vector\nrepresentation that encodes its semantic content."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2410.19572v5_p1_chunk000",
+          "paper_id": "2410.19572v5",
+          "title": "ChunkRAG: A Novel LLM-Chunk Filtering Method for RAG Systems",
+          "page": 1,
+          "score": 0.853476,
+          "text": "ChunkRAG: A Novel LLM-Chunk Filtering Method for RAG Systems\nIshneet Sukhvinder Singh\nRitvik Aggarwal\nIbrahim Allahverdiyev\nMuhammad Taha\nAslihan Akalin\nKevin Zhu\nSean O’Brien\nAlgoverse AI Research\nkevin@algoverse.us, seobrien@ucsd.edu\nAbstract\nRetrieval-Augmented\nGeneration\n(RAG)\nframeworks leveraging large language models\n(LLMs) frequently retrieve extraneous or\nweakly\nrelevant\ninformation,\nleading\nto\nfactual inaccuracies and hallucinations in\ngenerated responses.\nExisting document-\nlevel retrieval approaches lack sufficient\ngranularity to effectively filter non-essential\ncontent. This paper introduces ChunkRAG, a\nretrieval framework that refines information\nselection through semantic chunking and\nchunk-level evaluation. ChunkRAG applies\na dynamic greedy aggregation strategy to\nsegment documents into semantically coherent,\nvariable-length sections based on cosine sim-\nilarity. Empirical evaluations on the PopQA,\nPubHealth and Biography dataset indicate\nthat ChunkRAG improves response accuracy\nover state-of-the-art RAG methods.\nThe\nanalysis further demonstrates that chunk-level\nfiltering reduces redundant and weakly related\ninformation, enhancing the factual consistency"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2410.19572v5_p7_chunk002",
+          "paper_id": "2410.19572v5",
+          "title": "ChunkRAG: A Novel LLM-Chunk Filtering Method for RAG Systems",
+          "page": 7,
+          "score": 0.85338,
+          "text": "investigate domain-specific thresholds for varying\nchunk granularity needs and incorporate computa-\ntional efficiency metrics to assess scalability.\nConclusion\nWe introduced ChunkRAG, an LLM-driven chunk\nfiltering method that enhances retrieval-augmented\ngeneration precision and factuality through dy-\nnamic greedy chunk aggregation. Experiments on\nPopQA, PubHealth and Biography showed supe-\nriority over baselines, with its filtering ensuring\nrelevant, factual chunks were retained during gen-\neration, boosting reliability/accuracy and reducing\nhallucinations in multi-hop tasks. ChunkRAG ad-\ndresses core LLM retrieval challenges caused by\nirrelevant or hallucinated content.\nLimitations\nChunkRAG’s effectiveness depends on proper\nchunk segmentation and embedding quality, as er-\nrors can degrade output quality. While success-\nful on PopQA, PubHealth and Biography the sys-\ntem faces challenges including high computational"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2504.19754v1_p3_chunk001",
+          "paper_id": "2504.19754v1",
+          "title": "Reconstructing Context: Evaluating Advanced Chunking Strategies for Retrieval-Augmented Generation",
+          "page": 3,
+          "score": 0.842139,
+          "text": "segmentation models [14,12] and segment-then-predict models, trained end-to-end\nwithout explicit labels to optimize chunking for downstream task performance\n[17]. In 2024, late chunking and contextual retrieval introduced novel paradigms.\nBoth techniques have proven effective in retrieval benchmarks but remain largely\nuntested in integrated RAG workflows. Despite several RAG surveys [7,6,8],\nno prior work has compared these methods within a comprehensive evaluation\nframework. This study addresses this gap by holistically analyzing late chunking\nand contextual retrieval, offering actionable insights into their relative strengths\nand trade-offs.\nMethodology\nTo guide our study, we define the following research questions (RQs), aimed at\nevaluating different strategies for chunking and retrieval in RAG systems:\n– RQ#1: Compares the effectiveness of early versus late chunking strate-\ngies, utilizing different text segmenters and embedding models to evalu-\nate their impact on retrieval accuracy and downstream performance in RAG\nsystems.\n– RQ#2: Compares the effectiveness of contextual retrieval versus tra-\nditional early chunking strategies, utilizing different text segmenters"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2504.19754v1_p4_chunk000",
+          "paper_id": "2504.19754v1",
+          "title": "Reconstructing Context: Evaluating Advanced Chunking Strategies for Retrieval-Augmented Generation",
+          "page": 4,
+          "score": 0.841695,
+          "text": "4\nJ. Singh and C. Merola\nto align with the early and late chunking strategies under evaluation. This ad-\njustment allows us to explore how different embedding techniques influence the\nretrieval quality and, subsequently, the overall performance of the RAG system.\nAdditionally, we test dynamic segmenting models to further refine the chunk-\ning process, providing an adaptive mechanism that adjusts chunk sizes based on\ncontent characteristics. By evaluating the impact of these dynamic segmenting\nmodels, we aim to improve the overall retrieval efficiency and response generation\nwithin the RAG framework.\nEarly Chunking. Documents are segmented into text chunks, and each chunk\nis processed by the embedding model. The model generates token-level embed-\ndings for each chunk, which are subsequently aggregated using mean pooling to\nproduce a single embedding per chunk.\nLate Chunking. Late chunking [9] defers the chunking process. As shown in\nFigure 3.1, instead of segmenting the document initially, the entire document\nis first embedded at the token level. The resulting token embeddings are then\nsegmented into chunks, and mean pooling is applied to each chunk to generate the"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2607.01852v1_p1_chunk002",
+          "paper_id": "2607.01852v1",
+          "title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+          "page": 1,
+          "score": 0.840554,
+          "text": "answer. The quality of the RAG-generated answer is coupled\nwith the retrieval quality, the source data and the chunking\nstrategy. Conventional strategies are fixed-sized chunking or\nformat based recursive chunking. Semantic chunking gained\nprominence due to its potential to improve retrieval outcomes\nbased on sentence similarity. However, semantic strategies like\ncluster based chunking are computationally more demanding\ncompared to traditional methods [2]. Core contributions of this\npaper are as follows:\n• We establish a measure combining faithfulness and an-\nswer relevancy called Answer Quality Score (AQS).\n• We show issues regarding the evaluation using RAGAs\non mid-range hardware.\n• We show how different chunking strategies perform\nwithin this system using the RAGAs.\nII. RELATED WORK\nQu et al. demonstrate that plain fixed-size chunking is\nthe most cost-effective approach [2]. Their experiments were\nconducted on a mixture of datasets including both original and\nartificially combined documents, differing from the documents\nused in this work. Their findings may not generalize to\nsettings where documents are significantly larger and follow"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2410.19572v5_p7_chunk001",
+          "paper_id": "2410.19572v5",
+          "title": "ChunkRAG: A Novel LLM-Chunk Filtering Method for RAG Systems",
+          "page": 7,
+          "score": 0.839932,
+          "text": "Threshold\nChunks\nAvg.\nSimilarity Similarity\nRemoved Length\nBefore\nAfter\n0.5\n36.04\n0.2399\n0.2105\n0.6\n35.66\n0.2399\n0.2163\n0.7\n35.78\n0.2399\n0.2222\n0.8\n35.49\n0.2399\n0.2255\n0.9\n35.55\n0.2399\n0.2288\n6.4\nComparative Performance Analysis\nTable 3 illustrates the performance disparity be-\ntween the naive retriever and ChunkRAG with\nθ = 0.8. ChunkRAG consistently outperforms\nnaive retrieval by a significant margin. This high-\nlights the importance of advanced filtering, chunk-\nlevel relevance scoring and semantic chunking in\nimproving the retrieval system’s effectiveness.\nTable 3: Retriever Performance Comparison: Naive\nRetriever vs. ChunkRAG (θ = 0.8).\nRetriever\nType\nAverage Relevance\nScore\nNaive Retriever\n0.180\nChunkRAG (θ = 0.8)\n0.467\nDiscussion\nThe ablation study highlights redundancy filtering’s\nkey role in ChunkRAG, with dynamic chunk merg-\ning and optimal similarity thresholds (validated at\nθ = 0.8) balancing chunk reduction and relevance\nwhile preventing over-filtering. Future work could\ninvestigate domain-specific thresholds for varying\nchunk granularity needs and incorporate computa-\ntional efficiency metrics to assess scalability.\nConclusion"
+        }
+      ],
+      "metrics": {
+        "precision@5": 0.6,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit_rate@10": 1.0
+      }
+    }
+  ],
+  "caveat": "Recall@K is valid as corpus recall only if relevant_chunk_ids exhaustively identify relevant chunks. Incomplete labels yield pooled recall."
+}
